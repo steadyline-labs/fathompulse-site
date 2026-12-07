@@ -56,8 +56,8 @@
     <p>
       The collections, environments, variables, Smoke presets, run results and settings you create or
       import are stored locally on your device and are never sent to us. Uninstalling the app deletes
-      them. If you turn on your device's own backup, it may include this data in your personal account;
-      that is handled by your device's platform, not by us. If you connect a Postman API key (Pro) or a
+      them. On Android this data is excluded from device backup and device-to-device transfer. On iPhone,
+      a device backup you turn on may include it; that is handled by Apple, not by us. If you connect a Postman API key (Pro) or a
       Slack webhook, it is stored on your device and used only by the app, from your device.
     </p>
 
@@ -67,6 +67,8 @@
       the addresses in your collection, over the network your phone is on. They do not pass through any
       server of ours, and we cannot see them, their responses or your credentials. If an API is behind a
       VPN, you connect the VPN on your phone yourself; Fathom does not provide or manage a VPN.
+      If an address in your collection uses plain http instead of https, that request travels
+      unencrypted; the app warns you before such a run.
     </p>
 
     <h2>3. Permissions</h2>
