@@ -4,16 +4,16 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy - Fathom Pulse</title>
-<meta name="description" content="What data Fathom Pulse handles, what it doesn't, and the third-party services it uses." />
+<meta name="description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, no ads, anonymous Firebase usage and crash data, store-managed purchases." />
 <link rel="canonical" href="https://fathompulse.app/privacy.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fathom Pulse" />
 <meta property="og:url" content="https://fathompulse.app/privacy.html" />
 <meta property="og:title" content="Privacy Policy - Fathom Pulse" />
-<meta property="og:description" content="What data Fathom Pulse handles, what it doesn't, and the third-party services it uses." />
+<meta property="og:description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, no ads, anonymous Firebase usage and crash data, store-managed purchases." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Privacy Policy - Fathom Pulse" />
-<meta name="twitter:description" content="What data Fathom Pulse handles, what it doesn't, and the third-party services it uses." />
+<meta name="twitter:description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, no ads, anonymous Firebase usage and crash data, store-managed purchases." />
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -42,51 +42,51 @@
 <section>
   <div class="wrap legal" style="max-width: 780px;">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 11, 2026</p>
+    <p class="updated">Last updated: December 7, 2026</p>
 
     <p>
-      Fathom Pulse ("the app", "we") is developed by Steadyline Labs. This policy explains what
-      data the app handles and how the third-party services it uses handle data on our behalf.
+      Fathom Pulse ("Fathom", "the app", "we") is developed by Steadyline Labs. It is a companion app
+      that runs Postman collections from your phone. This policy explains what data the app handles,
+      what it does not, and how the third-party services it uses handle data.
     </p>
 
     <div class="callout">
-      The short version: the app has no account system. What you create in the app stays on your
-      device. We don't sell or share it, because we never receive it.
+      The short version: Fathom has no account system and no server of its own. Your collections,
+      environments and run results stay on your device. There are no ads and no tracking. We receive
+      only anonymous usage and crash data through Firebase, and the store handles your purchase.
     </div>
 
     <h2>1. Data stored on your device</h2>
     <p>
-      Everything you create or import in the app is stored locally on your
-      device and is never sent to us. Uninstalling the app deletes it. Your device's own backup
-      feature, if you have it turned on, may include this data in your personal account; that is
-      handled by your device's platform, not by us.
+      The collections, environments, variables, Smoke presets, run results and settings you create or
+      import are stored locally on your device and are never sent to us. Uninstalling the app deletes
+      them. If you turn on your device's own backup, it may include this data in your personal account;
+      that is handled by your device's platform, not by us. If you connect a Postman API key (Pro) or a
+      Slack webhook, it is stored on your device and used only by the app, from your device.
     </p>
 
-    <h2>2. Permissions</h2>
+    <h2>2. Requests the app sends</h2>
     <p>
-      The app asks only for the permissions it needs, and asks before using any optional ones. It
-      does not request location, contacts, camera, microphone or photo access.
+      When you run a collection, Fathom sends the requests you defined directly from your device to
+      the addresses in your collection, over the network your phone is on. They do not pass through any
+      server of ours, and we cannot see them, their responses or your credentials. If an API is behind a
+      VPN, you connect the VPN on your phone yourself; Fathom does not provide or manage a VPN.
     </p>
 
-    <h2>3. Third-party services</h2>
+    <h2>3. Permissions</h2>
     <ul>
-      <li><strong>Advertising (Google AdMob):</strong> the app may show ads, but not during the
-        first days after you install it, and full-screen ads are off unless we turn them on. Test
-        builds and our own development devices never request ads. AdMob may
-        collect device identifiers (such as the advertising ID), IP address and general device
-        information to serve and measure ads. Where required (for example in the EEA and the UK),
-        Google's consent form appears before any ad is requested, and you can review or change
-        your choice later in the app's settings. See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's ad policy</a>.</li>
-      <li><strong>Analytics and crash reports (Firebase Analytics, Crashlytics):</strong> basic usage
-        and crash information to find problems and improve the app. Usage analytics is switched on
-        only for real users; test builds and our own development devices send none. It is not
-        linked to your identity and never includes what you create in the app.</li>
-      <li><strong>Remote configuration (Firebase Remote Config):</strong> lets us adjust some app
-        settings without an update. It uses an anonymous installation identifier.</li>
-      <li><strong>Payments (Google Play, App Store):</strong> subscriptions, if any, are billed and managed by
-        the store. We never see your payment details; we only learn which subscription is active.</li>
-      <li><strong>Optional integrations:</strong> if you connect a third-party service yourself, the app
-        sends it only what you choose, directly from your device.</li>
+      <li><strong>Internet and network state:</strong> to send the requests your collections define.</li>
+      <li><strong>Notifications:</strong> only if you allow them, for the run notification and for alerts from scheduled checks (Pro).</li>
+    </ul>
+    <p>The app does not request location, contacts, camera, microphone or photo access.</p>
+
+    <h2>4. Third-party services</h2>
+    <ul>
+      <li><strong>Firebase Analytics:</strong> anonymous usage events (for example which screens and features are used) to improve the app. It is tied to a random installation identifier, not to your identity, and never includes the content of your collections, requests or results. Google signals are turned off, the advertising ID is not collected and no ad personalization is used.</li>
+      <li><strong>Firebase Crashlytics:</strong> crash reports with technical details such as device model, operating system version and the stack trace, so we can fix crashes.</li>
+      <li><strong>Firebase Remote Config:</strong> lets us adjust some app settings without an update, using an anonymous installation identifier.</li>
+      <li><strong>Purchases (Google Play, App Store):</strong> the one-time Pro purchase is processed and managed by the store. We never see your payment details; we only learn whether Pro is unlocked for your store account.</li>
+      <li><strong>Optional integrations:</strong> if you connect Postman API sync or a Slack webhook (Pro), the app talks to that service directly from your device and sends only what you choose. Their own privacy policies apply.</li>
     </ul>
     <p>
       These services process data under their own policies, including
@@ -94,19 +94,27 @@
       and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
     </p>
 
-    <h2>4. What we don't do</h2>
+    <h2>5. What we don't do</h2>
     <ul>
+      <li>We show no ads and use no advertising identifier.</li>
+      <li>We do not track you across other apps or websites.</li>
       <li>We don't require an account, login or any personal identifier.</li>
       <li>We don't sell or share your data.</li>
     </ul>
 
-    <h2>5. Children's privacy</h2>
+    <h2>6. Your choices</h2>
+    <p>
+      You can delete everything the app stores by uninstalling it. For the anonymous analytics and crash
+      data tied to an installation identifier, contact us and we will help with deletion where possible.
+    </p>
+
+    <h2>7. Children's privacy</h2>
     <p>The app is not directed at children, and we do not knowingly collect data from children under 13 (or the relevant age in your region).</p>
 
-    <h2>6. Changes to this policy</h2>
+    <h2>8. Changes to this policy</h2>
     <p>If this policy changes, we'll update the date at the top of this page. Continued use of the app after a change means you accept the updated policy.</p>
 
-    <h2>7. Contact</h2>
+    <h2>9. Contact</h2>
     <p>Questions about this policy: <a href="mailto:contact@fathompulse.app">contact@fathompulse.app</a></p>
   </div>
 </section>

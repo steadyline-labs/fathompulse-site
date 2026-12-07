@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fathom.pulse",
+      "sha256_cert_fingerprints": [
+        "EA:94:08:D5:0E:21:E0:87:2D:51:C1:37:33:57:25:B8:A5:F0:6A:9B:14:A0:4F:25:60:21:FC:5E:DB:1B:09:E3",
+        "BE:98:DB:5A:DC:F3:CD:C0:3C:48:35:3E:BC:0C:AD:C7:65:E8:21:61:07:AD:E8:B0:CC:B8:6A:71:EC:90:FE:C0"
+      ]
+    }
+  }
+]

@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) build settings.
+# .well-known must be published for Android App Links and iOS Universal Links.
+include:
+  - .well-known
