@@ -67,7 +67,7 @@
     "Re-run only the failed requests; copy any request as curl; share results as text",
     "Home screen widget, quick tile or Control Center control, notification action and run links (Pro)",
     "Slack webhook alerts, Postman API sync, custom certificates (CA, self-signed, mTLS) and scheduled checks (Pro)",
-    "Postman API sync, custom certificates and mTLS, scheduled checks, SSL checks (Pro)",
+    "Postman API sync, custom certificates and mTLS, scheduled checks, SSL certificate expiry alerts (Pro)",
     "No ads and no account; data stays on the device"
   ],
   "offers": {
@@ -206,8 +206,30 @@
 <section id="pricing">
   <div class="wrap">
     <h2 class="section-title">Free to start. Go Pro when you need it.</h2>
-    <p class="section-sub">Monthly, yearly or lifetime. 7-day free trial on monthly and yearly. No ads.</p>
-    <div class="pricing-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 760px; margin: 0 auto;">
+    <p class="section-sub">Monthly, yearly or lifetime. 7-day free trial on monthly and yearly, none on lifetime. No ads.</p>
+    <h3 class="tier-heading">Pro: pick one</h3>
+    <div class="tier-grid">
+      <div class="tier">
+        <div class="tier-name">Monthly</div>
+        <div class="tier-price">$4.99<span>/month</span></div>
+        <div class="tier-note">7-day free trial, then $4.99/month. Cancel any time.</div>
+        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Start 7-day free trial</a>
+      </div>
+      <div class="tier best">
+        <div class="tier-badges"><span class="badge badge-best">Best value</span><span class="badge badge-save">Save 56%</span></div>
+        <div class="tier-name">Yearly</div>
+        <div class="tier-price">$25.99<span>/year</span></div>
+        <div class="tier-note">7-day free trial, then $25.99/year. Cancel any time.</div>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Start 7-day free trial</a>
+      </div>
+      <div class="tier">
+        <div class="tier-name">Lifetime</div>
+        <div class="tier-price">$49.99<span>one-time</span></div>
+        <div class="tier-note">Pay once, Pro forever. No trial, no renewal.</div>
+        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get Lifetime</a>
+      </div>
+    </div>
+    <div class="pricing-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 860px; margin: 28px auto 0;">
       <div class="plan">
         <div class="plan-name">Free</div>
         <div class="price">$0</div>
@@ -219,7 +241,7 @@
           <li><span class="tick">✓</span> Stop on first failure, re-run failed requests</li>
           <li><span class="tick">✓</span> 1 Smoke preset</li>
           <li><span class="tick">✓</span> Copy as curl, share results as text</li>
-          <li><span class="tick">✓</span> Last 3 runs kept</li>
+          <li><span class="tick">✓</span> 3 results per collection</li>
           <li><span class="tick">✓</span> 1 pinned flow</li>
         </ul>
         <div class="store-pair">
@@ -228,19 +250,19 @@
         </div>
       </div>
       <div class="plan pro">
-        <div class="plan-name">Pro</div>
-        <div class="price">$4.99 <span>per month, or $25.99 per year</span></div>
-        <div class="plan-sub">7-day free trial on monthly and yearly. Or $49.99 once, lifetime.</div>
+        <div class="plan-name">Everything in Pro</div>
+        <div class="price">Monthly, Yearly or Lifetime</div>
+        <div class="plan-sub">Same features on every Pro option.</div>
         <ul>
           <li><span class="tick">✓</span> Everything in Free</li>
           <li><span class="tick">✓</span> Unlimited Smoke presets</li>
-          <li><span class="tick">✓</span> All triggers: widget, quick tile (Android) / Control Center (iOS 18 or later), notification, run link</li>
+          <li><span class="tick">✓</span> All triggers: widget, quick tile (Android) / Control Center (iOS 18 or later), notification Re-run, run link</li>
           <li><span class="tick">✓</span> Postman API sync</li>
           <li><span class="tick">✓</span> Custom certificates and mTLS</li>
           <li><span class="tick">✓</span> Scheduled checks with alerts (best effort, no exact-time guarantee)</li>
           <li><span class="tick">✓</span> Slack alerts</li>
-          <li><span class="tick">✓</span> SSL checks</li>
-          <li><span class="tick">✓</span> Last 30 runs kept, 10 pinned flows</li>
+          <li><span class="tick">✓</span> SSL certificate expiry alerts</li>
+          <li><span class="tick">✓</span> 30 results per collection, 10 pinned flows</li>
         </ul>
         <div class="store-pair">
           <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
@@ -249,7 +271,7 @@
       </div>
     </div>
     <p class="section-sub" style="margin-top: 32px;">
-      Regional prices may differ. Subscriptions renew automatically and are cancelled in your App Store or Google Play settings. Questions about buying for a team? <a href="mailto:purchase@fathompulse.app">purchase@fathompulse.app</a>
+      Regional prices may differ. Monthly and yearly renew automatically at the price shown after the 7-day trial until you cancel in your App Store or Google Play settings; if you cancel during the trial you are not charged. Lifetime is paid once. See the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>. Questions about buying for a team? <a href="mailto:purchase@fathompulse.app">purchase@fathompulse.app</a>
     </p>
   </div>
 </section>

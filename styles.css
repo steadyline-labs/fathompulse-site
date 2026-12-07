@@ -922,3 +922,19 @@ p.section-sub {
 @media (max-width: 480px) {
   .showcase.showcase-4 { grid-template-columns: 1fr; max-width: 300px; }
 }
+
+/* ---- Pro tiers ---- */
+.tier-heading { text-align: center; font-size: 15px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); margin: 28px 0 14px; }
+.tier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 860px; margin: 0 auto; align-items: stretch; }
+.tier { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; position: relative; text-align: left; }
+.tier.best { border: 2px solid var(--brand); }
+.tier-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+.badge-best { background: var(--brand); color: #fff; }
+.badge-save { background: #dcfce7; color: #166534; }
+.tier-name { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); margin-bottom: 10px; }
+.tier-price { font-size: 34px; font-weight: 700; line-height: 1.1; }
+.tier-price span { font-size: 15px; font-weight: 500; color: var(--text-muted); margin-left: 4px; }
+.tier-note { color: var(--text-muted); font-size: 14px; margin: 10px 0 20px; flex: 1; }
+.tier .btn { text-align: center; }
+@media (max-width: 760px) { .tier-grid { grid-template-columns: 1fr; } }
