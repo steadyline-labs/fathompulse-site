@@ -938,3 +938,16 @@ p.section-sub {
 .tier-note { color: var(--text-muted); font-size: 14px; margin: 10px 0 20px; flex: 1; }
 .tier .btn { text-align: center; }
 @media (max-width: 760px) { .tier-grid { grid-template-columns: 1fr; } }
+
+/* ---- Demo video (See it in action) ---- */
+.demo-video { margin: 0 auto 32px; max-width: 300px; }
+.demo-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: #1a4a66;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

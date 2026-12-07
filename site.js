@@ -65,3 +65,23 @@ var APP_STORE_URL = "";
   if (desktop.addEventListener) desktop.addEventListener("change", onChange);
   else if (desktop.addListener) desktop.addListener(onChange);
 })();
+
+/* ---- Demo video: play only while visible; poster only for reduced motion ---- */
+(function () {
+  "use strict";
+  var v = document.querySelector(".demo-video video");
+  if (!v) return;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) {
+    v.removeAttribute("autoplay");
+    v.pause();
+    return;
+  }
+  v.removeAttribute("autoplay");
+  if (!("IntersectionObserver" in window)) { v.play().catch(function () {}); return; }
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { v.play().catch(function () {}); } else { v.pause(); }
+    });
+  }, { threshold: 0.25 }).observe(v);
+})();
