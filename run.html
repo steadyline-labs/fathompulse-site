@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Open in Fathom Pulse</title>
+<meta name="description" content="A Fathom Pulse run link. Open it in the app, or get the app first." />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
+      Fathom Pulse
+    </a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap legal" style="max-width: 640px;">
+    <h1>Open in Fathom Pulse</h1>
+    <p>This is a Fathom Pulse run link. With the app installed it opens the Smoke preset on your phone; nothing runs until you tap Run.</p>
+    <p><a id="open-app" class="btn btn-primary" href="fathompulse://dashboard">Open in Fathom Pulse</a></p>
+
+    <h2>Don't have the app yet?</h2>
+    <p>
+      <a class="btn btn-ghost" href="https://apps.apple.com/app/id6844100978">Download on the App Store</a>
+      <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+    </p>
+    <div class="callout">Run links are a Pro feature. The preset lives on the phone that saved it, so open the link on that phone.</div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // /run?preset=<id> opens the same preset in the app (fathompulse://run?preset=<id>).
+  (function () {
+    var preset = new URLSearchParams(window.location.search).get("preset");
+    if (preset) {
+      document.getElementById("open-app").href = "fathompulse://run?preset=" + encodeURIComponent(preset);
+    }
+  })();
+</script>
+</body>
+</html>
