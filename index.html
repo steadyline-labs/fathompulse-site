@@ -3,224 +3,221 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Fathom Pulse - Coming soon</title>
-<meta name="description" content="Fathom Pulse is launching soon. Join the waitlist to hear on launch day." />
+<title>Fathom Pulse - API smoke checks in one tap</title>
+<meta name="description" content="Run your Postman collection's checks from your phone, one tap. No ads, no account. Free on iPhone and Android, with optional Pro." />
 <link rel="canonical" href="https://fathompulse.app/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fathom Pulse" />
+<meta property="og:url" content="https://fathompulse.app/" />
+<meta property="og:title" content="Fathom Pulse - API smoke checks in one tap" />
+<meta property="og:description" content="Run your Postman collection's checks from your phone, one tap. No ads, no account." />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<style>
-  :root {
-    --brand: #1b4965;
-    --accent: #1b4965;
-    --accent-soft: #cae9ff;
-    --bg: #f4f6fa;
-    --surface: #ffffff;
-    --border: #d7dee8;
-    --text: #16202a;
-    --text-muted: #56626f;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0e1520;
-      --surface: #141d29;
-      --border: #243244;
-      --text: #e8eef5;
-      --text-muted: #9aa7b5;
-      --accent: #cae9ff;
-      --accent-soft: #1b4965;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg);
-    color: var(--text);
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    padding: 24px;
-  }
-  .card {
-    max-width: 480px;
-    width: 100%;
-    text-align: center;
-  }
-  .mark {
-    width: 64px;
-    height: 64px;
-    border-radius: 16px;
-    background: none;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 24px;
-  }
-  .mark img { width: 64px; height: 64px; border-radius: 16px; }
-  h1 {
-    font-size: 28px;
-    line-height: 1.25;
-    margin: 0 0 12px;
-    letter-spacing: -0.01em;
-  }
-  p.lead {
-    color: var(--text-muted);
-    font-size: 16px;
-    line-height: 1.6;
-    margin: 0 0 36px;
-  }
-  .countdown {
-    display: flex;
-    gap: 12px;
-    justify-content: center;
-    margin-bottom: 32px;
-  }
-  .unit {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 14px 4px;
-    width: 70px;
-  }
-  .unit .num {
-    font-size: 26px;
-    font-weight: 700;
-    font-variant-numeric: tabular-nums;
-    color: var(--brand);
-  }
-  @media (prefers-color-scheme: dark) {
-    .unit .num { color: var(--accent); }
-  }
-  .unit .label {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--text-muted);
-    margin-top: 4px;
-  }
-  .footer {
-    font-size: 13px;
-    color: var(--text-muted);
-  }
-  .footer a { color: var(--text-muted); }
-  .waitlist {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 20px;
-  }
-  .waitlist input[type="email"] {
-    flex: 1;
-    min-width: 0;
-    padding: 12px 14px;
-    border-radius: 10px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    font-size: 15px;
-    font-family: inherit;
-  }
-  /* iOS Safari zooms the page when a field under 16px gets focus; iOS only. */
-  @supports (-webkit-touch-callout: none) {
-    .waitlist input[type="email"] { font-size: 16px; }
-  }
-  .waitlist input[type="email"]:focus {
-    outline: 2px solid var(--accent);
-    outline-offset: 1px;
-  }
-  .waitlist button {
-    padding: 12px 20px;
-    border-radius: 10px;
-    border: none;
-    background: var(--brand);
-    color: #fff;
-    font-size: 15px;
-    font-weight: 600;
-    font-family: inherit;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-  .waitlist button:hover { opacity: 0.92; }
-  .waitlist-note {
-    font-size: 13px;
-    color: var(--text-muted);
-    margin: -12px 0 28px;
-  }
-</style>
+<link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
 
-<div class="card">
-  <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
-  <h1>Fathom Pulse is almost here.</h1>
-  <p class="lead">Details coming soon. Stay tuned.</p>
-
-  <div class="countdown" id="countdown">
-    <div class="unit"><div class="num" id="cd-days">-</div><div class="label">Days</div></div>
-    <div class="unit"><div class="num" id="cd-hours">-</div><div class="label">Hrs</div></div>
-    <div class="unit"><div class="num" id="cd-mins">-</div><div class="label">Min</div></div>
-    <div class="unit"><div class="num" id="cd-secs">-</div><div class="label">Sec</div></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
+      Fathom Pulse
+    </a>
+    <nav class="primary">
+      <a href="#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#get">Get the app</a>
   </div>
+</header>
 
-  <form class="waitlist" id="waitlistForm" action="https://formspree.io/f/mnpndppr" method="POST">
-    <input type="email" name="email" placeholder="you@email.com" required aria-label="Email address" />
-    <input type="hidden" name="_subject" value="New Fathom Pulse waitlist signup" />
-    <button type="submit">Notify me</button>
-  </form>
-  <p class="waitlist-note" id="waitlistNote">No spam, just a launch-day email.</p>
-
-  <div class="footer">
-    Questions? <a href="mailto:contact@fathompulse.app">contact@fathompulse.app</a>
+<section class="hero" id="get">
+  <div class="wrap">
+    <span class="eyebrow">Companion to Postman</span>
+    <h1>API smoke checks in one tap</h1>
+    <p class="lead">Your Postman collection is ready on your computer. Fathom Pulse runs its checks from your phone, so you do not need to be at your desk when it matters. Deployed and walked away? On call over dinner? Tap once and see pass or fail in seconds.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6844100978">Download on the App Store</a>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+    </div>
+    <p class="hero-note">No ads. No account.</p>
   </div>
-</div>
+</section>
 
-<script>
-  var LAUNCH = new Date("2027-01-01T12:00:00Z").getTime();
+<section class="alt">
+  <div class="wrap">
+    <h2 class="section-title">How it works</h2>
+    <p class="section-sub">Four steps, and the first one is the work you already did.</p>
+    <div class="steps">
+      <div class="step"><div class="num"></div><div><h3>Prepare your collection in Postman</h3><p>On your computer, as you always do.</p></div></div>
+      <div class="step"><div class="num"></div><div><h3>Import it on your phone</h3><p>File, paste, share sheet, or Postman API sync (Pro).</p></div></div>
+      <div class="step"><div class="num"></div><div><h3>Save a preset</h3><p>Pick the collection, folder and environment.</p></div></div>
+      <div class="step"><div class="num"></div><div><h3>Run it from wherever you are</h3><p>One tap, and you see pass or fail.</p></div></div>
+    </div>
+  </div>
+</section>
 
-  function tick() {
-    var now = Date.now();
-    var diff = Math.max(0, LAUNCH - now);
-    var days = Math.floor(diff / 86400000);
-    var hours = Math.floor((diff % 86400000) / 3600000);
-    var mins = Math.floor((diff % 3600000) / 60000);
-    var secs = Math.floor((diff % 60000) / 1000);
-    document.getElementById("cd-days").textContent = days;
-    document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
-    document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
-    document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
-  }
-  tick();
-  setInterval(tick, 1000);
+<section class="">
+  <div class="wrap feature">
+    <figure class="phone"><img src="/assets/1-dashboard.png" alt="Every API you rely on, at a glance" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>Every API you rely on, at a glance</h2>
+      <p>Pin your flows to the Dashboard and see which are healthy, failing or degraded. Auto-check runs when the phone allows it, not on a fixed schedule.</p>
+    </div>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap feature reverse">
+    <figure class="phone"><img src="/assets/2-import.png" alt="Bring the Postman collection you already have" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>Bring the Postman collection you already have</h2>
+      <p>Prepare your collection in Postman on your computer, then import it on your phone: file, paste or the share sheet. Postman v2.1 collections and environments.</p>
+    </div>
+  </div>
+</section>
+<section class="">
+  <div class="wrap feature">
+    <figure class="phone"><img src="/assets/3-sanity-check.png" alt="Is it still working? One tap to check" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>Is it still working? One tap to check</h2>
+      <p>A sanity check runs your requests and shows pass or fail with per-request status and time. Share the result as text.</p>
+    </div>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap feature reverse">
+    <figure class="phone"><img src="/assets/4-performance-check.png" alt="Measure response times with parallel requests" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>Measure response times with parallel requests</h2>
+      <p>A performance check sends parallel requests from your phone and measures how fast the API responds.</p>
+    </div>
+  </div>
+</section>
+<section class="">
+  <div class="wrap feature">
+    <figure class="phone"><img src="/assets/5-result.png" alt="A clear verdict, full detail one tap away" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>A clear verdict, full detail one tap away</h2>
+      <p>Plain-language verdict first, then the numbers: percentiles, latency, requests per second and error rate.</p>
+    </div>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap feature reverse">
+    <figure class="phone"><img src="/assets/6-slack.png" alt="Failures reach your team's Slack" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>Failures reach your team's Slack</h2>
+      <p>Get a notification when a pinned flow fails and send the summary to your Slack channel (Pro).</p>
+    </div>
+  </div>
+</section>
+<section class="">
+  <div class="wrap feature">
+    <figure class="phone"><img src="/assets/7-widget.png" alt="Auto-checked, right on your home screen" width="300" loading="lazy" /></figure>
+    <div class="feature-text">
+      <h2>Auto-checked, right on your home screen</h2>
+      <p>A home screen widget shows the state of your pinned flows at a glance (Pro).</p>
+    </div>
+  </div>
+</section>
 
-  // Free Formspree plans don't support the server-side _next redirect, so
-  // submit via fetch and redirect client-side instead once it succeeds.
-  var form = document.getElementById("waitlistForm");
-  var note = document.getElementById("waitlistNote");
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var data = new FormData(form);
-    var submitBtn = form.querySelector("button");
-    submitBtn.disabled = true;
-    fetch(form.action, {
-      method: "POST",
-      body: data,
-      headers: { Accept: "application/json" },
-    })
-      .then(function (res) {
-        if (res.ok) {
-          window.location.href = "/thanks.html";
-        } else {
-          submitBtn.disabled = false;
-          note.textContent = "Something went wrong, try again in a moment.";
-        }
-      })
-      .catch(function () {
-        submitBtn.disabled = false;
-        note.textContent = "Something went wrong, try again in a moment.";
-      });
-  });
-</script>
+<section>
+  <div class="wrap">
+    <h2 class="section-title">Built for backend and QA</h2>
+    <p class="section-sub">Everything is the Postman you know, on a smaller screen.</p>
+    <div class="grid">
+      <div class="card"><h3>Run what you need</h3><p>A whole collection, one folder or a single request.</p></div>
+      <div class="card"><h3>Scripts and chaining</h3><p>Pre-request and test scripts, pm.test and pm.expect checks, variables chained between requests.</p></div>
+      <div class="card"><h3>Stop or re-run</h3><p>Stop on first failure, or re-run only the failed requests.</p></div>
+      <div class="card"><h3>Clear failures</h3><p>Per-request status, time and failure reason.</p></div>
+      <div class="card"><h3>Copy as curl</h3><p>Copy any request as curl, and share results as text.</p></div>
+      <div class="card"><h3>One tap, several ways (Pro)</h3><p>Home screen widget, notification action, and a run link you can drop in Slack, a CI job or a runbook. A run link always asks for one confirmation before running.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <h2 class="section-title">Free to use. Pro when you need more.</h2>
+    <p class="section-sub">Pro comes as monthly, yearly or lifetime. Monthly and yearly include a 7-day free trial.</p>
+    <div class="pricing-grid">
+      <div class="plan">
+        <div class="plan-name">Free</div>
+        <div class="price">$0</div>
+        <div class="plan-sub">No ads, no account.</div>
+        <ul>
+          <li>Import, run all, folder or single request</li>
+          <li>Scripts and chaining</li>
+          <li>Stop on first failure, re-run failed</li>
+          <li>1 preset</li>
+          <li>Copy as curl, share as text</li>
+          <li>Last 3 runs, 1 pinned flow</li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <div class="plan-name">Pro</div>
+        <div class="price">$4.99 <span>/ month</span></div>
+        <div class="plan-sub">or $25.99 / year. 7-day free trial on both.</div>
+        <ul>
+          <li>Unlimited presets</li>
+          <li>All triggers: widget, notification, run link (plus Control Center on iOS 18 or later, Quick Settings tile on Android)</li>
+          <li>Postman API sync</li>
+          <li>Custom certificates and mTLS</li>
+          <li>Scheduled checks with alerts (best effort, the OS decides the exact timing)</li>
+          <li>Slack alerts</li>
+          <li>SSL checks</li>
+          <li>Last 30 runs, 10 pinned flows</li>
+        </ul>
+        <p class="plan-sub">Subscriptions renew automatically until cancelled in your Apple Account or Google Play settings.</p>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Lifetime</div>
+        <div class="price">$49.99 <span>one-time</span></div>
+        <div class="plan-sub">Everything in Pro, pay once.</div>
+        <ul>
+          <li>One-time purchase</li>
+          <li>No renewal</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width: 780px;">
+    <h2 class="section-title">Your data stays on your device</h2>
+    <p class="section-sub">There are no ads and no account. Your collections and results stay on your device. The app sends anonymous usage and crash data (Firebase Analytics and Crashlytics); Google signals are off. <a href="privacy.html">Read the privacy policy</a>.</p>
+    <h2 class="section-title">Good to know</h2>
+    <p class="section-sub" style="margin-bottom: 16px;">Fathom Pulse is a companion to Postman, not a replacement and not a load testing tool. Internal APIs behind a VPN: connect your VPN on the phone as usual. Only send requests to APIs you own or are authorized to test.</p>
+    <p class="section-sub">Questions? See the <a href="support.html">FAQ and support page</a>.</p>
+    <p class="hero-note">Postman is a trademark of its owner; Fathom Pulse only reads Postman collection files and is not affiliated with or endorsed by Postman.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="section-title">Get Fathom Pulse</h2>
+    <p class="section-sub">Free on iPhone and Android.</p>
+    <div class="hero"  style="padding:0"><div class="actions">
+      <a class="btn btn-primary" href="https://apps.apple.com/app/id6844100978">Download on the App Store</a>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+    </div></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
