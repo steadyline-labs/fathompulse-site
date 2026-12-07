@@ -1,0 +1,31 @@
+# Fathom Pulse
+
+> Fathom Pulse is an Android and iOS companion app for Postman collections. You prepare the collection in Postman on your computer; the app runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. No account, no ads.
+
+## What it does
+- Imports Postman v2.1 collections and environments: file, paste or share sheet. Postman API sync is a Pro feature.
+- Smoke presets (collection, folder, environment): run with one tap from the Dashboard. 1 preset in Free, unlimited in Pro. Production environments are marked in orange.
+- Runs a whole collection, a folder or a single request, with pre-request and test scripts (pm.test, pm.expect) and variables chained between requests.
+- Result: pass or fail for the run, and per request status, time and failure reason. Stops on first failure, re-runs only the failed requests, copies requests as curl, shares results as text and can send a summary to Slack.
+- Pro triggers: home screen widget, quick settings tile (Android) or Control Center control (iOS 18 or later), notification action, and run links for Slack, CI or runbooks (a run link always asks for confirmation first).
+- Pro also adds Postman API sync, custom certificates and mTLS (company CA, self-signed hosts, client certificate), scheduled checks with alerts (best effort, no exact-time guarantee), Slack webhook alerts, SSL checks, 30 runs of history and 10 pinned flows. Free includes 3 runs of history and 1 pinned flow.
+
+## Key facts
+- Companion to Postman, not a replacement and not a load testing tool. Not affiliated with or endorsed by Postman.
+- Price: free to use. Pro is $4.99 monthly, $25.99 yearly or $49.99 lifetime (one-time); 7-day free trial on monthly and yearly; subscriptions auto-renew and are cancelled in App Store or Google Play settings (regional prices may differ). No ads. No account.
+- Privacy: no account. Collections, environments and results stay on the device. Firebase Analytics and Crashlytics collect anonymous usage and crash data; Google signals are off; no advertising ID.
+- Requests go straight from the phone to the user's API. APIs behind a VPN work when the user connects their VPN on the phone.
+- Intended only for APIs the user owns or is authorized to test; see the Terms of Service.
+
+## Pages
+- Homepage: https://fathompulse.app/
+- How it works: https://fathompulse.app/how-to.html
+- FAQ: https://fathompulse.app/faq.html
+- Support: https://fathompulse.app/support.html
+- Privacy Policy: https://fathompulse.app/privacy.html
+- Terms of Service: https://fathompulse.app/terms.html
+- App Store listing: coming soon (iOS version is in App Review)
+- Google Play listing: https://play.google.com/store/apps/details?id=com.fathom.pulse
+
+## Contact
+support@fathompulse.app (help), contact@fathompulse.app (general), purchase@fathompulse.app (team purchases)

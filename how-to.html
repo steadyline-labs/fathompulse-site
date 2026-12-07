@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How it works - Fathom Pulse</title>
+<meta name="description" content="A step-by-step guide to importing a Postman collection, saving a Smoke preset and running it with one tap in Fathom Pulse." />
+<link rel="canonical" href="https://fathompulse.app/how-to.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fathom Pulse" />
+<meta property="og:url" content="https://fathompulse.app/how-to.html" />
+<meta property="og:title" content="How it works - Fathom Pulse" />
+<meta property="og:description" content="A step-by-step guide to importing a Postman collection, saving a Smoke preset and running it with one tap in Fathom Pulse." />
+<meta property="og:image" content="https://fathompulse.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="How it works - Fathom Pulse" />
+<meta name="twitter:description" content="A step-by-step guide to importing a Postman collection, saving a Smoke preset and running it with one tap in Fathom Pulse." />
+<meta name="twitter:image" content="https://fathompulse.app/og.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#1B4965" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "From Postman collection to a one-tap Smoke check, in six steps",
+  "description": "A step-by-step guide to importing a Postman collection, saving a Smoke preset and running it with one tap in Fathom Pulse.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Prepare the collection on your computer",
+      "text": "Build and edit your collection in Postman as you always do, then export it (Postman v2.1 collection JSON, plus the environment if you use one)."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Import it on your phone",
+      "text": "In Fathom Pulse open Collections & Environments and tap Import collection: pick the file, paste the JSON or share it into the app from Files, Mail or Slack. Import an environment the same way. With Pro you can sync from the Postman API instead."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Save a Smoke preset",
+      "text": "Save the collection, folder and environment you care about as a Smoke preset. Free includes 1 preset; Pro makes it unlimited. Production environments are marked in orange."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Run it with one tap",
+      "text": "Tap Run on the Dashboard. You see pass or fail in seconds, and for every request its status, time and failure reason. Scripts, pm.test and pm.expect checks and chained variables run as they do in Postman."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Fix, re-run, share",
+      "text": "Re-run only the failed requests or run everything again. Copy any request as curl, share the results as text, or send the summary to Slack."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Run it from anywhere (Pro)",
+      "text": "Run a preset from a home screen widget, a quick tile (Android) or Control Center control (iOS 18 or later), a notification action or a run link in Slack, a CI job or a runbook. Run links always ask for one confirmation first. Pro also adds scheduled checks with alerts, which are best effort because the phone decides when background work runs, and certificates for internal APIs (custom CA, self-signed hosts, mTLS)."
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
+      Fathom Pulse
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a href="how-to.html" class="current" aria-current="page">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <nav aria-label="Menu">
+        <a href="how-to.html" class="current" aria-current="page">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="store-pair">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom: 24px;">
+  <div class="wrap">
+    <span class="eyebrow">Guide</span>
+    <h1>From Postman collection to a one-tap Smoke check, in six steps</h1>
+    <p class="lead">Free covers steps 1 to 5. Pro adds the one-tap triggers, scheduling and more.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="steps">
+
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Prepare the collection on your computer</h3>
+          <p>Build and edit your collection in Postman as you always do, then export it (Postman v2.1 collection JSON, plus the environment if you use one).</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Import it on your phone</h3>
+          <p>In Fathom Pulse open Collections &amp; Environments and tap Import collection: pick the file, paste the JSON or share it into the app from Files, Mail or Slack. Import an environment the same way. With Pro you can sync from the Postman API instead.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Save a Smoke preset</h3>
+          <p>Save the collection, folder and environment you care about as a Smoke preset. Free includes 1 preset; Pro makes it unlimited. Production environments are marked in orange.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Run it with one tap</h3>
+          <p>Tap Run on the Dashboard. You see pass or fail in seconds, and for every request its status, time and failure reason. Scripts, pm.test and pm.expect checks and chained variables run as they do in Postman.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Fix, re-run, share</h3>
+          <p>Re-run only the failed requests or run everything again. Copy any request as curl, share the results as text, or send the summary to Slack.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Run it from anywhere (Pro)</h3>
+          <p>Run a preset from a home screen widget, a quick tile (Android) or Control Center control (iOS 18 or later), a notification action or a run link in Slack, a CI job or a runbook. Run links always ask for one confirmation first. Pro also adds scheduled checks with alerts, which are best effort because the phone decides when background work runs, and certificates for internal APIs (custom CA, self-signed hosts, mTLS).</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
+    <div class="links">
+      <a href="how-to.html">How it works</a>
+      <a href="faq.html">FAQ</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -4,20 +4,30 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Terms of Service - Fathom Pulse</title>
-<meta name="description" content="The terms for using Fathom Pulse." />
+<meta name="description" content="The terms for using Fathom Pulse, especially: only use it with APIs you own or are authorized to test." />
 <link rel="canonical" href="https://fathompulse.app/terms.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fathom Pulse" />
 <meta property="og:url" content="https://fathompulse.app/terms.html" />
 <meta property="og:title" content="Terms of Service - Fathom Pulse" />
-<meta property="og:description" content="The terms for using Fathom Pulse." />
+<meta property="og:description" content="The terms for using Fathom Pulse, especially: only use it with APIs you own or are authorized to test." />
+<meta property="og:image" content="https://fathompulse.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Terms of Service - Fathom Pulse" />
-<meta name="twitter:description" content="The terms for using Fathom Pulse." />
-<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<meta name="twitter:description" content="The terms for using Fathom Pulse, especially: only use it with APIs you own or are authorized to test." />
+<meta name="twitter:image" content="https://fathompulse.app/og.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#1B4965" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<script src="site.js" defer></script>
 </head>
 <body>
 
@@ -27,39 +37,76 @@
       <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
       Fathom Pulse
     </a>
-    <nav class="primary">
+    <nav class="primary" aria-label="Main">
+      <a href="how-to.html">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <nav aria-label="Menu">
+        <a href="how-to.html">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="store-pair">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      </div>
+    </div>
   </div>
 </header>
 
 <section>
   <div class="wrap legal" style="max-width: 780px;">
     <h1>Terms of Service</h1>
-    <p class="updated">Last updated: September 26, 2026</p>
+    <p class="updated">Last updated: December 7, 2026</p>
 
     <p>By downloading, installing, or using Fathom Pulse ("the app"), you agree to these terms.</p>
 
-    <h2>1. Acceptable use</h2>
+    <h2>1. What the app is for</h2>
+    <p>
+      Fathom Pulse is a companion app for Postman collections. It sends real HTTP requests from
+      your device to the URLs defined in the collections you import, when you run them or when you
+      set up a Smoke preset, scheduled check or run link. It is not a load testing tool.
+    </p>
+
+    <h2>2. Only test what you're authorized to test</h2>
     <div class="callout">
-      Use the app lawfully, and only with systems and services you own or are authorized to use.
-      Using it against a third party's system without permission may be illegal in your
-      jurisdiction and is strictly against these terms.
+      You must only use Fathom Pulse with APIs and servers that you own, or that you are
+      explicitly authorized to test. Sending requests to a third party's system without
+      permission may be illegal in your jurisdiction and is strictly against these terms.
     </div>
     <p>
-      You are solely responsible for how you use the app and for any consequences. We have no
-      visibility into how you use the app.
+      You are solely responsible for the targets you configure, the settings you choose, and
+      any consequences of running a check, including any cost, rate limiting, or downtime it
+      causes on the target system. We have no visibility into what you test and cannot warn you
+      if a target isn't yours to test.
     </p>
 
-    <h2>2. No warranty</h2>
+    <h2>3. No warranty</h2>
     <p>
-      The app is provided "as is". We don't guarantee that it's free of bugs, that it's
-      accurate, or that it's fit for any particular purpose.
+      The app is provided "as is". We don't guarantee it's free of bugs, that its results
+      are perfectly accurate, or that it's fit for any particular purpose. Use its results as one signal among others, not as the
+      sole basis for a critical decision. Scheduled checks are provided without any timing guarantee: whether and
+      when scheduled checks run depends on your device and its operating system (background limits, battery saving,
+      network).
     </p>
 
-    <h2>3. Free version and Pro purchase</h2>
+    <h2>4. Free version and Pro purchase</h2>
     <p>
       Fathom Pulse is free to use. Some features are unlocked with Pro, which you can buy as a monthly
       subscription, a yearly subscription or a one-time lifetime purchase. Prices are shown in the app
@@ -88,22 +135,18 @@
       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Apple Standard End User License Agreement (EULA)</a>
       also applies.
     </p>
-    <p>
-      Scheduled checks and alerts are best effort: whether and when they run depends
-      on your device and its operating system, and there is no guarantee of exact timing.
-    </p>
 
-    <h2>4. Limitation of liability</h2>
+    <h2>5. Limitation of liability</h2>
     <p>
       To the maximum extent permitted by law, we are not liable for any damages arising from
-      your use of the app - including data loss or lost
+      your use of the app - including damages to a target system you tested, data loss, or lost
       business - whether direct, indirect, incidental, or consequential.
     </p>
 
-    <h2>5. Changes</h2>
+    <h2>6. Changes</h2>
     <p>We may update these terms as the app changes. Continued use after a change means you accept the updated terms.</p>
 
-    <h2>6. Contact</h2>
+    <h2>7. Contact</h2>
     <p>Questions about these terms: <a href="mailto:contact@fathompulse.app">contact@fathompulse.app</a></p>
   </div>
 </section>
@@ -112,8 +155,11 @@
   <div class="wrap">
     <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
     <div class="links">
+      <a href="how-to.html">How it works</a>
+      <a href="faq.html">FAQ</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
     </div>
   </div>
 </footer>

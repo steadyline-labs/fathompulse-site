@@ -1,0 +1,67 @@
+/* Fathom Pulse marketing site - small shared script (mobile menu, store links) */
+
+/*
+ * App Store link. Leave empty until the iOS listing is live.
+ * While empty, every App Store button renders as a disabled "Coming soon" button.
+ * At launch, paste the listing URL here, e.g. "https://apps.apple.com/app/id0000000000".
+ */
+var APP_STORE_URL = "";
+
+(function () {
+  "use strict";
+
+  /* ---- App Store buttons ---- */
+  if (APP_STORE_URL) {
+    var stores = document.querySelectorAll("[data-app-store]");
+    for (var i = 0; i < stores.length; i++) {
+      var a = stores[i];
+      a.setAttribute("href", APP_STORE_URL);
+      a.removeAttribute("aria-disabled");
+      a.classList.remove("is-soon");
+      a.textContent = "Download on the App Store";
+    }
+  }
+
+  /* ---- Mobile menu ---- */
+  var toggle = document.querySelector(".nav-toggle");
+  var menu = toggle && document.getElementById(toggle.getAttribute("aria-controls"));
+  if (!toggle || !menu) return;
+
+  function isOpen() {
+    return toggle.getAttribute("aria-expanded") === "true";
+  }
+
+  function setOpen(open, returnFocus) {
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    menu.hidden = !open;
+    if (!open && returnFocus) toggle.focus();
+  }
+
+  toggle.addEventListener("click", function () {
+    setOpen(!isOpen(), false);
+  });
+
+  menu.addEventListener("click", function (e) {
+    if (e.target.closest("a[href]")) setOpen(false, false);
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if ((e.key === "Escape" || e.key === "Esc") && isOpen()) {
+      setOpen(false, true);
+    }
+  });
+
+  document.addEventListener("click", function (e) {
+    if (isOpen() && !menu.contains(e.target) && !toggle.contains(e.target)) {
+      setOpen(false, false);
+    }
+  });
+
+  var desktop = window.matchMedia("(min-width: 721px)");
+  var onChange = function () {
+    if (desktop.matches && isOpen()) setOpen(false, false);
+  };
+  if (desktop.addEventListener) desktop.addEventListener("change", onChange);
+  else if (desktop.addListener) desktop.addListener(onChange);
+})();

@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FAQ - Fathom Pulse</title>
+<meta name="description" content="Answers to common questions about Fathom Pulse: Smoke presets, run links, Slack alerts, what is free and what Pro adds, and privacy." />
+<link rel="canonical" href="https://fathompulse.app/faq.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fathom Pulse" />
+<meta property="og:url" content="https://fathompulse.app/faq.html" />
+<meta property="og:title" content="FAQ - Fathom Pulse" />
+<meta property="og:description" content="Answers to common questions about Fathom Pulse: Smoke presets, run links, Slack alerts, what is free and what Pro adds, and privacy." />
+<meta property="og:image" content="https://fathompulse.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="FAQ - Fathom Pulse" />
+<meta name="twitter:description" content="Answers to common questions about Fathom Pulse: Smoke presets, run links, Slack alerts, what is free and what Pro adds, and privacy." />
+<meta name="twitter:image" content="https://fathompulse.app/og.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#1B4965" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What exactly is Fathom Pulse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A companion app for Postman collections. You prepare the collection in Postman on your computer, then Fathom Pulse runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. It works on Android and iOS. No ads, no account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a Postman account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if you want Postman API sync (Pro). Otherwise Fathom reads the standard Postman v2.1 collection and environment JSON, the same file you get from Postman's Export button, by file, paste or share sheet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this replace Postman?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Build and edit collections in Postman on your computer. Fathom Pulse runs the checks you already prepared from your phone. It is not affiliated with or endorsed by Postman."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it a load testing tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Fathom runs your requests as a Smoke check, one request after another, and tells you which passed and which failed. It does not generate load."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Smoke preset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A saved choice of collection, folder and environment. Run it with one tap from the Dashboard, and with Pro also from a home screen widget, a quick tile (Android) or Control Center control (iOS 18 or later), a notification action or a run link."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I run?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The whole collection, a single folder or a single request. You can stop on the first failure, and re-run only the requests that failed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it run my pre-request and test scripts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fathom runs pre-request and test scripts, including pm.test and pm.expect checks and variables chained from one request to the next, for example a login token."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does a result show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pass or fail for the run, and for every request its status, time and failure reason. You can re-run only the failed requests, copy any request as curl and share the results as text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a run link?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A link such as https://fathompulse.app/run?preset=... that you can put in Slack, a CI job or a runbook. Opening it on your phone asks for one confirmation before running; it never runs silently. The preset lives on the phone that saved it, so open the link on that phone. Run links are a Pro trigger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work with internal APIs behind a VPN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if your phone can reach them. Connect your VPN on the phone as you normally do. Fathom does not provide or manage a VPN. For private certificate authorities, self-signed hosts and client certificates (mTLS), see the Certificates settings (Pro)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do Slack alerts work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Connect a Slack webhook (Pro). Fathom Pulse then sends test summaries and failure alerts to your team's Slack channel. You can label each device, so the channel can tell which phone sent a message. The webhook is stored on your device and the app talks to Slack directly from your phone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it run checks on a schedule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With Pro, yes, with alerts and optional Slack messages. Scheduling is best effort: Android and iOS decide when background work runs, so there is no guarantee of exact timing, and it can be delayed by battery saving or background limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I get for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Import, run all, a folder or a single request, scripts and chaining, stop on first failure, re-run failed requests, 1 Smoke preset, copy as curl, text sharing, the last 3 runs and 1 pinned flow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Pro add?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unlimited presets, all triggers (widget, quick tile on Android or Control Center on iOS 18 or later, notification, run link), Postman API sync, custom certificates and mTLS, scheduled checks with alerts, Slack alerts, SSL checks, the last 30 runs and 10 pinned flows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Pro pricing work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro is available as a monthly subscription ($4.99), a yearly subscription ($25.99) or a one-time lifetime purchase ($49.99). Monthly and yearly include a 7-day free trial and renew automatically until you cancel in your App Store or Google Play settings. Lifetime is paid once. Regional prices may differ. Billing and refunds are handled by Apple or Google."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does my collection data live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On your device. Fathom has no account system and no server of its own. Requests go straight from your phone to the API you configured."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you track how I use the app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We use Firebase Analytics for anonymous usage data and Firebase Crashlytics for crash reports. Google signals are off, there is no advertising ID and no ads. It never includes the content of your collections or results. See the Privacy Policy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it with any API?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only APIs you own or are authorized to test. See the Terms of Service."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
+      Fathom Pulse
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a href="how-to.html">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="faq.html" class="current" aria-current="page">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <nav aria-label="Menu">
+        <a href="how-to.html">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="faq.html" class="current" aria-current="page">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="store-pair">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom: 8px;">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h1>Frequently asked questions</h1>
+  </div>
+</section>
+
+<section style="padding-top: 8px;">
+  <div class="wrap" style="max-width: 780px;">
+
+    <div class="faq-group-title">General</div>
+    <details class="faq-item" open>
+      <summary>What exactly is Fathom Pulse?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>A companion app for Postman collections. You prepare the collection in Postman on your computer, then Fathom Pulse runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. It works on Android and iOS. No ads, no account.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Do I need a Postman account?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Only if you want Postman API sync (Pro). Otherwise Fathom reads the standard Postman v2.1 collection and environment JSON, the same file you get from Postman's Export button, by file, paste or share sheet.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Does this replace Postman?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>No. Build and edit collections in Postman on your computer. Fathom Pulse runs the checks you already prepared from your phone. It is not affiliated with or endorsed by Postman.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Is it a load testing tool?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>No. Fathom runs your requests as a Smoke check, one request after another, and tells you which passed and which failed. It does not generate load.</p>
+      </div>
+    </details>
+    <div class="faq-group-title">Running checks</div>
+    <details class="faq-item">
+      <summary>What is a Smoke preset?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>A saved choice of collection, folder and environment. Run it with one tap from the Dashboard, and with Pro also from a home screen widget, a quick tile (Android) or Control Center control (iOS 18 or later), a notification action or a run link.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>What can I run?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>The whole collection, a single folder or a single request. You can stop on the first failure, and re-run only the requests that failed.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Does it run my pre-request and test scripts?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Yes. Fathom runs pre-request and test scripts, including pm.test and pm.expect checks and variables chained from one request to the next, for example a login token.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>What does a result show?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Pass or fail for the run, and for every request its status, time and failure reason. You can re-run only the failed requests, copy any request as curl and share the results as text.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>What is a run link?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>A link such as https://fathompulse.app/run?preset=... that you can put in Slack, a CI job or a runbook. Opening it on your phone asks for one confirmation before running; it never runs silently. The preset lives on the phone that saved it, so open the link on that phone. Run links are a Pro trigger.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Does it work with internal APIs behind a VPN?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Yes, if your phone can reach them. Connect your VPN on the phone as you normally do. Fathom does not provide or manage a VPN. For private certificate authorities, self-signed hosts and client certificates (mTLS), see the Certificates settings (Pro).</p>
+      </div>
+    </details>
+    <div class="faq-group-title">Alerts and Slack</div>
+    <details class="faq-item">
+      <summary>How do Slack alerts work?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Connect a Slack webhook (Pro). Fathom Pulse then sends test summaries and failure alerts to your team's Slack channel. You can label each device, so the channel can tell which phone sent a message. The webhook is stored on your device and the app talks to Slack directly from your phone.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Can it run checks on a schedule?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>With Pro, yes, with alerts and optional Slack messages. Scheduling is best effort: Android and iOS decide when background work runs, so there is no guarantee of exact timing, and it can be delayed by battery saving or background limits.</p>
+      </div>
+    </details>
+    <div class="faq-group-title">Free vs Pro</div>
+    <details class="faq-item">
+      <summary>What do I get for free?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Import, run all, a folder or a single request, scripts and chaining, stop on first failure, re-run failed requests, 1 Smoke preset, copy as curl, text sharing, the last 3 runs and 1 pinned flow.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>What does Pro add?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Unlimited presets, all triggers (widget, quick tile on Android or Control Center on iOS 18 or later, notification, run link), Postman API sync, custom certificates and mTLS, scheduled checks with alerts, Slack alerts, SSL checks, the last 30 runs and 10 pinned flows.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>How does Pro pricing work?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Pro is available as a monthly subscription ($4.99), a yearly subscription ($25.99) or a one-time lifetime purchase ($49.99). Monthly and yearly include a 7-day free trial and renew automatically until you cancel in your App Store or Google Play settings. Lifetime is paid once. Regional prices may differ. Billing and refunds are handled by Apple or Google.</p>
+      </div>
+    </details>
+    <div class="faq-group-title">Privacy &amp; data</div>
+    <details class="faq-item">
+      <summary>Where does my collection data live?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>On your device. Fathom has no account system and no server of its own. Requests go straight from your phone to the API you configured.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Do you track how I use the app?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>We use Firebase Analytics for anonymous usage data and Firebase Crashlytics for crash reports. Google signals are off, there is no advertising ID and no ads. It never includes the content of your collections or results. See the Privacy Policy.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Can I use it with any API?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Only APIs you own or are authorized to test. See the Terms of Service.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
+    <div class="links">
+      <a href="how-to.html">How it works</a>
+      <a href="faq.html">FAQ</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

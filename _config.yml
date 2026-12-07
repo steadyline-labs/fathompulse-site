@@ -1,4 +1,9 @@
 # GitHub Pages (Jekyll) build settings.
+# Internal folders that live in this repo but must not be published with the site.
+exclude:
+  - marketing/
+  - tools/
+  - node_modules/
 # .well-known must be published for Android App Links and iOS Universal Links.
 include:
   - .well-known

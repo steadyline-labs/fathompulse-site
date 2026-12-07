@@ -11,39 +11,74 @@
 <meta property="og:url" content="https://fathompulse.app/support.html" />
 <meta property="og:title" content="Support - Fathom Pulse" />
 <meta property="og:description" content="Help and contact for Fathom Pulse." />
+<meta property="og:image" content="https://fathompulse.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Support - Fathom Pulse" />
 <meta name="twitter:description" content="Help and contact for Fathom Pulse." />
-<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<meta name="twitter:image" content="https://fathompulse.app/og.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#1B4965" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<script src="site.js" defer></script>
 </head>
 <body>
-
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
       Fathom Pulse
     </a>
-    <nav class="primary">
+    <nav class="primary" aria-label="Main">
+      <a href="how-to.html">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <a href="support.html">Terms</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <nav aria-label="Menu">
+        <a href="how-to.html">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="store-pair">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      </div>
+    </div>
   </div>
 </header>
 
 <section>
   <div class="wrap legal" style="max-width: 780px;">
     <h1>Support</h1>
-    <p>Fathom Pulse is a companion app that runs the Smoke checks of your API collections from your phone. Need help? Write to <a href="mailto:support@fathompulse.app">support@fathompulse.app</a> and include your app version and iOS version.</p>
+    <p>Fathom Pulse is a companion app that runs the checks of your API collections from your phone. Need help? Write to <a href="mailto:support@fathompulse.app">support@fathompulse.app</a> and include your app version and your Android or iOS version.</p>
+    <p><a class="btn btn-primary" href="https://wa.me/905512507661?text=Hi%2C%20I%20need%20help%20with%20Fathom%20Pulse." target="_blank" rel="noopener">Chat on WhatsApp</a></p>
 
     <h2>Frequently asked questions</h2>
 
     <h3>How do I try the app without my own collection?</h3>
-    <p>On the Dashboard tap "Try a sample collection". It opens the sample; tap "Smoke run" and "Start run". One row is red on purpose.</p>
+    <p>On the Dashboard tap "Try a sample collection". It opens the sample; start a run from there. One row is red on purpose.</p>
 
     <h3>How do I import my collection?</h3>
     <p>Export a Postman v2.1 collection on your computer. In the app open Collections &amp; Environments, tap "Import collection", then paste the JSON or pick a .json or .zip file.</p>
@@ -52,19 +87,19 @@
     <p>No. There is no account and no login. Your collections and results stay on your device.</p>
 
     <h3>What does Pro unlock, and how do I restore it?</h3>
-    <p>Pro comes as monthly ($4.99), yearly ($25.99) or lifetime ($49.99, one-time). Monthly and yearly include a 7-day free trial and renew automatically; cancel any time in your App Store or Google Play subscription settings. Refunds are handled by Apple or Google. Pro unlocks unlimited presets, widget, Control Center (iOS 18 or later), notification and run link triggers, scheduled checks and more. Use "Restore purchases" on the paywall or in Settings after reinstalling or on a new device.</p>
+    <p>Pro comes as monthly ($4.99), yearly ($25.99) or lifetime ($49.99, one-time). Monthly and yearly include a 7-day free trial and renew automatically; cancel any time in your App Store or Google Play subscription settings. Refunds are handled by Apple or Google. Pro unlocks unlimited presets, widget, Control Center (iOS 18 or later), quick tile (Android), notification and run link triggers, Slack alerts, scheduled checks and more.</p>
 
     <h3>My internal API is behind a VPN.</h3>
-    <p>Connect your VPN in iOS as usual. The app does not provide a VPN.</p>
+    <p>Connect your VPN on your phone as usual. The app does not provide a VPN.</p>
 
     <h3>Scheduled checks did not run at the exact time.</h3>
-    <p>Scheduled checks are best effort. iOS decides when background work runs, so exact timing is not guaranteed.</p>
+    <p>Scheduled checks are best effort. Android and iOS decide when background work runs, so exact timing is not guaranteed.</p>
 
     <h3>A request is red. Is the app broken?</h3>
     <p>Tap the row to see the status, time and failure reason. Failed rows come from the API response or your test scripts.</p>
 
     <h2>More</h2>
-    <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
+    <p><a href="faq.html">Full FAQ</a> &middot; <a href="how-to.html">How it works</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
     <p>Fathom Pulse is not affiliated with or endorsed by Postman.</p>
   </div>
 </section>
@@ -73,6 +108,8 @@
   <div class="wrap">
     <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
     <div class="links">
+      <a href="how-to.html">How it works</a>
+      <a href="faq.html">FAQ</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
       <a href="support.html">Support</a>
