@@ -12,11 +12,11 @@
 <style>
   :root {
     --brand: #1b4965;
-    --accent: #5fa8d3;
+    --accent: #1b4965;
     --accent-soft: #cae9ff;
-    --bg: #fbfbfe;
+    --bg: #f4f6fa;
     --surface: #ffffff;
-    --border: #e2e6ee;
+    --border: #d7dee8;
     --text: #16202a;
     --text-muted: #56626f;
   }
@@ -24,11 +24,11 @@
     :root {
       --bg: #0e1520;
       --surface: #141d29;
-      --border: #263140;
-      --text: #eaf0f6;
-      --text-muted: #9aa8b6;
-      --accent: #7cbde0;
-      --accent-soft: #234258;
+      --border: #243244;
+      --text: #e8eef5;
+      --text-muted: #9aa7b5;
+      --accent: #cae9ff;
+      --accent-soft: #1b4965;
     }
   }
   * { box-sizing: border-box; }
@@ -40,7 +40,7 @@
     justify-content: center;
     background: var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     padding: 24px;
   }
   .card {
@@ -52,13 +52,13 @@
     width: 64px;
     height: 64px;
     border-radius: 16px;
-    background: var(--brand);
+    background: none;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     margin-bottom: 24px;
   }
-  .mark svg { width: 34px; height: 34px; }
+  .mark img { width: 64px; height: 64px; border-radius: 16px; }
   h1 {
     font-size: 28px;
     line-height: 1.25;
@@ -152,11 +152,7 @@
 <body>
 
 <div class="card">
-  <span class="mark">
-    <svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20 54 L38 54 L46 30 L58 78 L66 54 L88 54" stroke="#cae9ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-    </svg>
-  </span>
+  <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
   <h1>Fathom Pulse is almost here.</h1>
   <p class="lead">Details coming soon. Stay tuned.</p>
 
