@@ -1,6 +1,6 @@
 # Fathom Pulse
 
-> Fathom Pulse is an Android companion app (iOS coming soon) for Postman collections. You prepare the collection in Postman on your computer; the app runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. No account, no ads.
+> Fathom Pulse is an API runner and API testing app for Android (iOS coming soon). It works with your Postman collections. You prepare the collection in Postman on your computer; the app runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. No account, no ads.
 
 ## What it does
 - Imports Postman v2.1 collections and environments: file, paste or share sheet. Postman API sync is a Pro feature.
