@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Fathom Pulse - API smoke checks in one tap</title>
-<meta name="description" content="Run your Postman collection&#39;s Smoke checks from your phone, one tap. Smoke presets, widget, Slack alerts, certificates for internal APIs. No ads, no account. Free, with Pro monthly, yearly or lifetime." />
+<title>Fathom Pulse: API Client for Android, Postman Runner</title>
+<meta name="description" content="Android API client that runs your Postman collection as a smoke test from your phone. One tap, pass or fail in seconds. Free, no ads, no account." />
 <link rel="canonical" href="https://fathompulse.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fathom Pulse" />
 <meta property="og:url" content="https://fathompulse.app/" />
-<meta property="og:title" content="Fathom Pulse - API smoke checks in one tap" />
-<meta property="og:description" content="Run your Postman collection&#39;s Smoke checks from your phone, one tap. Smoke presets, widget, Slack alerts, certificates for internal APIs. No ads, no account. Free, with Pro monthly, yearly or lifetime." />
+<meta property="og:title" content="Fathom Pulse: API Client for Android, Postman Runner" />
+<meta property="og:description" content="Android API client that runs your Postman collection as a smoke test from your phone. One tap, pass or fail in seconds. Free, no ads, no account." />
 <meta property="og:image" content="https://fathompulse.app/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Fathom Pulse, a Postman collection runner for Android" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fathom Pulse - API smoke checks in one tap" />
-<meta name="twitter:description" content="Run your Postman collection&#39;s Smoke checks from your phone, one tap. Smoke presets, widget, Slack alerts, certificates for internal APIs. No ads, no account. Free, with Pro monthly, yearly or lifetime." />
+<meta name="twitter:title" content="Fathom Pulse: API Client for Android, Postman Runner" />
+<meta name="twitter:description" content="Android API client that runs your Postman collection as a smoke test from your phone. One tap, pass or fail in seconds. Free, no ads, no account." />
 <meta name="twitter:image" content="https://fathompulse.app/og.png" />
 <link rel="icon" href="/favicon.ico" sizes="32x32" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -25,6 +26,7 @@
 <meta name="theme-color" content="#1B4965" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 <script src="site.js" defer></script>
@@ -40,13 +42,11 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Fathom Pulse",
-  "url": "https://fathompulse.app/",
+  "name": "Steadyline Labs",
+  "url": "https://steadylinelabs.com",
   "logo": "https://fathompulse.app/imgs/app_icon_512x512.png",
-  "email": "purchase@fathompulse.app",
-  "sameAs": [
-    "https://play.google.com/store/apps/details?id=com.fathom.pulse"
-  ]
+  "email": "contact@fathompulse.app",
+  "brand": {"@type": "Brand", "name": "Fathom Pulse"}
 }
 </script>
 <script type="application/ld+json">
@@ -55,7 +55,9 @@
   "@type": "SoftwareApplication",
   "name": "Fathom Pulse",
   "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "Android, iOS",
+  "operatingSystem": "Android (iOS coming soon)",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.fathom.pulse",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.fathom.pulse",
   "url": "https://fathompulse.app/",
   "description": "A companion app for Postman collections. Prepare the collection on your computer, then run its Smoke checks from your phone with one tap, without being at your desk. No ads, no account.",
   "featureList": [
@@ -66,16 +68,15 @@
     "Smoke presets (collection, folder, environment) you run with one tap; pass or fail with status, time and failure reason per request",
     "Re-run only the failed requests; copy any request as curl; share results as text",
     "Home screen widget, quick tile or Control Center control, notification action and run links (Pro)",
-    "Slack webhook alerts, Postman API sync, custom certificates (CA, self-signed, mTLS) and scheduled checks (Pro)",
     "Postman API sync, custom certificates and mTLS, scheduled checks, SSL certificate expiry alerts (Pro)",
     "No ads and no account; data stays on the device"
   ],
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "Free to use; Pro is $4.99 per month, $25.99 per year or $49.99 lifetime, with a 7-day free trial on monthly and yearly"
-  }
+  "offers": [
+    {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "Free to use, 1 Smoke preset, 3 results per collection, 1 pinned flow"},
+    {"@type": "Offer", "name": "Pro monthly", "price": "4.99", "priceCurrency": "USD", "description": "7-day free trial, then $4.99 per month"},
+    {"@type": "Offer", "name": "Pro yearly", "price": "25.99", "priceCurrency": "USD", "description": "7-day free trial, then $25.99 per year"},
+    {"@type": "Offer", "name": "Pro lifetime", "price": "49.99", "priceCurrency": "USD", "description": "One-time purchase, no trial"}
+  ]
 }
 </script>
 </head>
@@ -84,7 +85,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <span class="mark"><img src="/favicon.svg" alt="" width="64" height="64" /></span>
+      <span class="mark"><img src="/favicon.svg" alt="Fathom Pulse logo" width="64" height="64" /></span>
       Fathom Pulse
     </a>
     <nav class="primary" aria-label="Main">
@@ -185,6 +186,27 @@
         <p>With Pro, add your company CA, trust self-signed hosts or present a client certificate (mTLS). VPN is up to you: connect it on the phone as usual.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="section-title">A Postman collection runner for Android</h2>
+    <p class="section-sub">
+      Fathom Pulse is an API client for Android built around one job: running the Postman collection you
+      already have. Import the collection and its environment, save a preset, and run the whole collection, a
+      folder or a single request from your phone, with pre-request and test scripts and variables chained
+      between requests.
+    </p>
+    <p class="section-sub">
+      Use it as a quick API tester and smoke test app: one tap gives you pass or fail for the run, plus status,
+      time and failure reason for each request. It is not a load testing tool, and it does not replace Postman.
+      It is the part of Postman you want in your pocket.
+    </p>
+    <p class="section-sub">
+      With Pro you can also run checks on a schedule and get an alert or a Slack message when something fails,
+      a lightweight way to keep an eye on an API. Scheduling is best effort, so it is not an uptime monitoring service.
+    </p>
   </div>
 </section>
 
