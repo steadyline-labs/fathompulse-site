@@ -18,7 +18,7 @@
 - Intended only for APIs the user owns or is authorized to test; see the Terms of Service.
 
 ## Pages
-- Homepage (also a Postman collection runner and API client for Android): https://fathompulse.app/
+- Homepage (API runner and API client for Android): https://fathompulse.app/
 - How it works: https://fathompulse.app/how-to.html
 - FAQ: https://fathompulse.app/faq.html
 - Support: https://fathompulse.app/support.html
