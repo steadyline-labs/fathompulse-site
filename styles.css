@@ -902,3 +902,40 @@ p.section-sub {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
+
+/* Download strip: fixed bottom band, shown after the first screen, hidden while an
+   in-page store button or the footer is on screen. Not dismissible (same as TLU / Bil At). */
+.dl-strip {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -8px 24px -12px rgba(16, 24, 32, 0.22);
+  transform: translateY(100%);
+  visibility: hidden;
+  transition: transform 0.25s ease, visibility 0s linear 0.25s;
+}
+.dl-strip.is-visible {
+  transform: translateY(0);
+  visibility: visible;
+  transition: transform 0.25s ease, visibility 0s;
+}
+.dl-strip > span { font-size: 15px; font-weight: 700; color: var(--text); }
+.dl-strip .btn { white-space: nowrap; }
+@media (max-width: 560px) {
+  .dl-strip > span { display: none; }
+  .dl-strip { gap: 8px; padding-left: 10px; padding-right: 10px; }
+  .dl-strip .btn { padding: 8px 12px; font-size: 13px; }
+}
+body:has(.nav-toggle[aria-expanded="true"]) .dl-strip { transform: translateY(100%); visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .dl-strip, .dl-strip.is-visible { transition: none; }
+}

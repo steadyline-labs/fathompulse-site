@@ -85,3 +85,35 @@ var APP_STORE_URL = "";
     });
   }, { threshold: 0.25 }).observe(v);
 })();
+
+/* ---- Download strip: after the first screen; hidden while an in-page store button or the footer is visible ---- */
+(function () {
+  "use strict";
+  var bar = document.getElementById("dlStrip");
+  if (!bar) return;
+  var targets = [];
+  var all = document.querySelectorAll("[data-app-store], a[href*='play.google.com']");
+  for (var i = 0; i < all.length; i++) {
+    if (!bar.contains(all[i]) && !all[i].closest("header, nav")) targets.push(all[i]);
+  }
+  var footer = document.querySelector(".site-footer");
+  if (footer) targets.push(footer);
+  var seen = [];
+  var past = false;
+  function update() {
+    var hit = false;
+    for (var k = 0; k < seen.length; k++) if (seen[k]) hit = true;
+    bar.classList.toggle("is-visible", past && !hit);
+  }
+  window.addEventListener("scroll", function () {
+    past = window.scrollY > Math.min(400, window.innerHeight * 0.6);
+    update();
+  }, { passive: true });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[targets.indexOf(e.target)] = e.isIntersecting; });
+      update();
+    });
+    targets.forEach(function (t) { io.observe(t); });
+  }
+})();
