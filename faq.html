@@ -4,20 +4,20 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>FAQ: API Testing App, API Runner, REST Client | Fathom Pulse</title>
-<meta name="description" content="Answers on running API checks and smoke tests from your phone, OpenAPI, Swagger and Postman imports, Slack alerts, free vs Pro pricing and privacy." />
+<meta name="description" content="Answers on running API checks and smoke tests from your phone, OpenAPI, Swagger, Postman and Bruno imports, Slack alerts, free vs Pro pricing and privacy." />
 <link rel="canonical" href="https://fathompulse.app/faq.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fathom Pulse" />
 <meta property="og:url" content="https://fathompulse.app/faq.html" />
 <meta property="og:title" content="FAQ: API Testing App, API Runner, REST Client | Fathom Pulse" />
-<meta property="og:description" content="Answers on running API checks and smoke tests from your phone, OpenAPI, Swagger and Postman imports, Slack alerts, free vs Pro pricing and privacy." />
+<meta property="og:description" content="Answers on running API checks and smoke tests from your phone, OpenAPI, Swagger, Postman and Bruno imports, Slack alerts, free vs Pro pricing and privacy." />
 <meta property="og:image" content="https://fathompulse.app/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Fathom Pulse, an API spec runner for Android" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="FAQ: API Testing App, API Runner, REST Client | Fathom Pulse" />
-<meta name="twitter:description" content="Answers on running API checks and smoke tests from your phone, OpenAPI, Swagger and Postman imports, Slack alerts, free vs Pro pricing and privacy." />
+<meta name="twitter:description" content="Answers on running API checks and smoke tests from your phone, OpenAPI, Swagger, Postman and Bruno imports, Slack alerts, free vs Pro pricing and privacy." />
 <meta name="twitter:image" content="https://fathompulse.app/og.png" />
 <link rel="icon" href="/favicon.ico" sizes="32x32" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -40,7 +40,7 @@
       "name": "What exactly is Fathom Pulse?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An API spec runner. Import an OpenAPI or Swagger spec, or a Postman collection, and Fathom Pulse runs its requests from your phone with one tap, so you do not need to be at your desk when it matters. It works on Android and iOS. No ads, no account."
+        "text": "An API spec runner. Import an OpenAPI or Swagger spec, or a Postman or Bruno collection, and Fathom Pulse runs its requests from your phone with one tap, so you do not need to be at your desk when it matters. It works on Android and iOS. No ads, no account."
       }
     },
     {
@@ -49,6 +49,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Only if you want Postman API sync (Pro). Otherwise Fathom reads the standard Postman v2.1 collection and environment JSON, the same file you get from Postman's Export button, by file, paste or share sheet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I import Bruno collections?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Fathom Pulse imports Bruno collections: zipped .bru collection folders (bruno.json, collection and folder .bru files, environments), Bruno's exported JSON, the newer YAML (OpenCollection) format and single .bru files. It maps requests, params, headers, bodies (json, text, xml, form-urlencoded, multipart, graphql), auth (inherit, basic, bearer, API key), collection, folder and request variables and environments (secrets stay secrets), and it runs Bruno scripts and tests (test(), expect, res, req and bru helpers) and assert blocks. Unsupported pieces (digest and OAuth2 token fetch, bru.sendRequest and async, gRPC and WebSocket, file bodies) are skipped with a clear note, never a crash. The free and Pro split is the same as for Postman import. It is not affiliated with or endorsed by Bruno."
       }
     },
     {
@@ -181,10 +189,10 @@
     },
     {
       "@type": "Question",
-      "name": "Works with OpenAPI, Swagger and Postman?",
+      "name": "Works with OpenAPI, Swagger, Postman and Bruno?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Fathom Pulse is an API spec runner and API client for Android. Import an OpenAPI 3.0/3.1 or Swagger 2.0 spec, or a Postman collection, and Fathom Pulse runs its requests from your phone as a smoke test with one tap. It is not a load testing tool and it does not replace Postman."
+        "text": "Yes. Fathom Pulse is an API spec runner and API client for Android. Import an OpenAPI 3.0/3.1 or Swagger 2.0 spec, or a Postman or Bruno collection, and Fathom Pulse runs its requests from your phone as a smoke test with one tap. It is not a load testing tool and it does not replace Postman."
       }
     }
   ]
@@ -246,13 +254,19 @@
     <details class="faq-item" open>
       <summary>What exactly is Fathom Pulse?<span class="plus">+</span></summary>
       <div class="faq-body">
-        <p>An API spec runner. Import an OpenAPI or Swagger spec, or a Postman collection, and Fathom Pulse runs its requests from your phone with one tap, so you do not need to be at your desk when it matters. It works on Android and iOS. No ads, no account.</p>
+        <p>An API spec runner. Import an OpenAPI or Swagger spec, or a Postman or Bruno collection, and Fathom Pulse runs its requests from your phone with one tap, so you do not need to be at your desk when it matters. It works on Android and iOS. No ads, no account.</p>
       </div>
     </details>
     <details class="faq-item">
       <summary>Do I need a Postman account?<span class="plus">+</span></summary>
       <div class="faq-body">
         <p>Only if you want Postman API sync (Pro). Otherwise Fathom reads the standard Postman v2.1 collection and environment JSON, the same file you get from Postman's Export button, by file, paste or share sheet.</p>
+      </div>
+    </details>
+    <details class="faq-item">
+      <summary>Can I import Bruno collections?<span class="plus">+</span></summary>
+      <div class="faq-body">
+        <p>Yes. Fathom Pulse imports Bruno collections: zipped .bru collection folders (bruno.json, collection and folder .bru files, environments), Bruno's exported JSON, the newer YAML (OpenCollection) format and single .bru files. It maps requests, params, headers, bodies (json, text, xml, form-urlencoded, multipart, graphql), auth (inherit, basic, bearer, API key), collection, folder and request variables and environments (secrets stay secrets), and it runs Bruno scripts and tests (test(), expect, res, req and bru helpers) and assert blocks. Unsupported pieces (digest and OAuth2 token fetch, bru.sendRequest and async, gRPC and WebSocket, file bodies) are skipped with a clear note, never a crash. The free and Pro split is the same as for Postman import. It is not affiliated with or endorsed by Bruno.</p>
       </div>
     </details>
     <details class="faq-item">
@@ -269,9 +283,9 @@
     </details>
     <div class="faq-group-title">Running checks</div>
     <details class="faq-item">
-      <summary>Works with OpenAPI, Swagger and Postman?<span class="plus">+</span></summary>
+      <summary>Works with OpenAPI, Swagger, Postman and Bruno?<span class="plus">+</span></summary>
       <div class="faq-body">
-        <p>Yes. Fathom Pulse is an API spec runner and API client for Android. Import an OpenAPI 3.0/3.1 or Swagger 2.0 spec, or a Postman collection, and Fathom Pulse runs its requests from your phone as a smoke test with one tap. It is not a load testing tool and it does not replace Postman.</p>
+        <p>Yes. Fathom Pulse is an API spec runner and API client for Android. Import an OpenAPI 3.0/3.1 or Swagger 2.0 spec, or a Postman or Bruno collection, and Fathom Pulse runs its requests from your phone as a smoke test with one tap. It is not a load testing tool and it does not replace Postman.</p>
       </div>
     </details>
     <details class="faq-item">
