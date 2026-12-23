@@ -1085,3 +1085,8 @@ html, body { overflow-x: hidden; }
 .fmt pre { overflow-x: auto; }
 .float-chip { white-space: nowrap; }
 @media (max-width: 860px) { .hero-art { padding: 0 8px; } .chip-b { right: 4px; font-size: 11.5px; } .phone { width: min(280px, 78%); } }
+.uc-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (min-width: 720px) { .uc-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; } }
+.uc-media { aspect-ratio: 9/16; background: var(--surface-2); }
+.uc-media video { width: 100%; height: 100%; aspect-ratio: auto; }
+.uc figcaption { padding: 12px 14px; font-size: 13.5px; }

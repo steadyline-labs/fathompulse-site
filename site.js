@@ -117,3 +117,23 @@ var APP_STORE_URL = "";
     targets.forEach(function (t) { io.observe(t); });
   }
 })();
+
+(function () {
+  "use strict";
+  var vids = document.querySelectorAll("video[data-src]");
+  if (!vids.length) return;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function play(v) {
+    if (reduce) return;
+    if (!v.getAttribute("src")) v.setAttribute("src", v.getAttribute("data-src"));
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+  if (!("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) play(e.target); else e.target.pause();
+    });
+  }, { threshold: 0.35, rootMargin: "100px 0px" });
+  vids.forEach(function (v) { io.observe(v); });
+})();

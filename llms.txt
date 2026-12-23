@@ -21,6 +21,9 @@ PRO (monthly, yearly with a 7-day trial, or lifetime)
 - Postman API sync.
 - TLS: custom CA, self-signed hosts, mTLS client certificates.
 
+## Use-case videos
+Eight short clips on the homepage (https://fathompulse.app/#use-cases): release smoke, spec to checks, one client for every format, incident, scheduled monitoring and SSL, team run link, internal APIs with a custom CA or mTLS, small business site. Core idea: API checks wherever there is no computer.
+
 ## Who it is for
 - Testers: import the spec, get checks, share a clear pass or fail.
 - Developers: hit real endpoints, chain tokens, copy as curl, see timing.
