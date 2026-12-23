@@ -44,7 +44,7 @@
     {"@type":"Question","name":"Can I run a Postman collection on Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. Share a Postman v2.1 collection JSON (and its environment) into the app and tap Run. Requests go straight from the phone to your API, and pm.test and pm.expect scripts and chained variables run in the app. Postman API sync is a Pro feature."}},
     {"@type":"Question","name":"Can I use a Bruno collection on mobile?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import a zipped .bru folder, Bruno's exported JSON, OpenCollection YAML or a single .bru file. Scripts, tests and assert blocks run. Unsupported pieces such as digest auth, OAuth2 token fetch, bru.sendRequest, gRPC, WebSocket and file bodies are skipped with a clear note."}},
     {"@type":"Question","name":"Is it an API client or a health check app?","acceptedAnswer":{"@type":"Answer","text":"Both. Use it as a REST client for quick HTTP requests, as a smoke test runner with a one-tap preset (collection, folder, environment), or, with Pro, as an API monitor with scheduled checks and alerts. Each request shows its status, time and failure reason."}},
-    {"@type":"Question","name":"Does it replace Postman or Bruno?","acceptedAnswer":{"@type":"Answer","text":"No. You prepare specs and collections on your computer. Fathom Pulse runs them from your phone when you are away from your desk. It is not affiliated with or endorsed by Postman, Bruno, the OpenAPI Initiative or SmartBear."}},
+    {"@type":"Question","name":"Does it replace Postman or Bruno?","acceptedAnswer":{"@type":"Answer","text":"No. You prepare specs and collections on your computer. Fathom Pulse turns them into checks you can run in one tap. It is not affiliated with or endorsed by Postman, Bruno, the OpenAPI Initiative or SmartBear."}},
     {"@type":"Question","name":"Is it a load testing tool?","acceptedAnswer":{"@type":"Answer","text":"No. It sends your requests one by one, or a few in parallel, to answer whether your API is up and returning what you expect. It makes no claims about capacity or stress."}},
     {"@type":"Question","name":"Does it cost anything?","acceptedAnswer":{"@type":"Answer","text":"Free to use, with no ads and no account. Pro (monthly, yearly or lifetime) adds home screen widget and other one-tap triggers, Postman API sync, scheduled checks with alerts and custom certificates. See pricing on the home page."}}
     ]}
@@ -96,8 +96,8 @@
 <section class="hero" style="padding-bottom: 24px;">
   <div class="wrap">
     <span class="eyebrow">Guide</span>
-    <h1>An API client for Android: run OpenAPI, Swagger, Postman and Bruno checks from your phone</h1>
-    <p class="lead"><strong>Short answer:</strong> import an OpenAPI or Swagger spec, or a Postman or Bruno collection, into Fathom Pulse and tap Run. You get pass or fail for every request, with status, response time and the failure reason. It works as a REST client, a smoke test runner and (Pro) an API monitor. Free, no ads, no account.</p>
+    <h1>An API client for Android: run OpenAPI, Swagger, Postman and Bruno checks in one place</h1>
+    <p class="lead"><strong>Short answer:</strong> Fathom Pulse is one API client for OpenAPI, Swagger, Postman and Bruno. Import a spec or a collection and the checks are built for you: tap Run and get pass or fail for every request, with status, response time and the failure reason. It is a tester's tool, a developer's helper and, with scheduled checks and alerts (Pro), a helper in incident processes. Free, no ads, no account.</p>
     <div class="actions">
       <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
       <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
@@ -107,8 +107,12 @@
 
 <section>
   <div class="wrap" style="max-width:760px">
-    <h2 class="section-title">Why run API checks from your phone?</h2>
-    <p>You prepare specs and collections on your computer. But the moment you need an answer is often away from it: you deployed, you left, and someone asks whether the API is still fine. A phone that runs the same prepared checks answers in seconds, without opening a laptop.</p>
+    <h2 class="section-title">What it takes off your plate</h2>
+    <ul>
+      <li><strong>Writing API checks by hand.</strong> From a spec, every operation becomes a request with status checks from the documented 2xx codes and response schemas.</li>
+      <li><strong>Switching between tools.</strong> OpenAPI, Swagger, Postman and Bruno files all run in the same client.</li>
+      <li><strong>Setting up paid monitoring.</strong> Scheduled checks with alerts (Pro) need no account and no service; your data stays on the device. They are best effort, since Android decides the exact timing.</li>
+    </ul>
 
     <h2 class="section-title" style="margin-top:32px">What you can import</h2>
     <ul>
@@ -119,7 +123,7 @@
 
     <h2 class="section-title" style="margin-top:32px">How to do it</h2>
     <ol>
-      <li><strong>Import on the phone.</strong> Install <a href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Fathom Pulse</a>, open Collections &amp; Environments and pick the file, paste it, or share it into the app from Files, Mail or Slack.</li>
+      <li><strong>Import.</strong> Install <a href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Fathom Pulse</a>, open Collections &amp; Environments and pick the file, paste it, or share it into the app from Files, Mail or Slack.</li>
       <li><strong>Save a Smoke preset.</strong> Choose the collection, folder and environment you care about, such as a handful of health and login requests.</li>
       <li><strong>Tap Run.</strong> Requests go straight from your phone to your API. pm.test and pm.expect scripts, pre-request scripts and variables chained between requests (a login token, for example) run in the app.</li>
       <li><strong>Read the result.</strong> Pass or fail for the run, and per request the status, time and failure reason. Re-run only the failed requests, copy a request as curl, or share the result as text.</li>
@@ -128,7 +132,7 @@
     <figure style="margin:24px 0;text-align:center"><img src="imgs/fp-2_result.webp" alt="Fathom Pulse result screen: 2 of 3 requests passed, one failed with status 500 and the reason" width="270" height="480" loading="lazy" style="max-width:270px;width:100%;height:auto;border-radius:16px" /></figure>
 
     <h2 class="section-title" style="margin-top:32px">What it checks, and what it does not</h2>
-    <p>It answers &ldquo;is it up, and is the result still what I expect?&rdquo; with the checks from your spec or the assertions you already wrote. It shows response time per request from your device. It is not a load testing tool and makes no claims about capacity. It does not replace your desktop tools: it runs what you prepared there. APIs behind a VPN work when you connect the VPN on the phone. Use it only on APIs you own or are authorized to test.</p>
+    <p>It answers &ldquo;is it up, and is the result still what I expect?&rdquo; with the checks from your spec or the assertions you already wrote. It shows response time per request from your device. It is not a load testing tool and makes no claims about capacity. It does not replace your desktop tools: it runs what you prepared there. APIs behind a VPN work when you connect the VPN on the device. Use it only on APIs you own or are authorized to test.</p>
     <figure style="margin:24px 0;text-align:center"><img src="imgs/fp-1_smoke-presets.webp" alt="Fathom Pulse Smoke presets on the Android dashboard" width="270" height="480" loading="lazy" style="max-width:270px;width:100%;height:auto;border-radius:16px" /></figure>
 
     <h2 class="section-title" style="margin-top:32px">Questions</h2>
@@ -150,7 +154,7 @@
     </details>
     <details class="faq-item">
       <summary>Does it replace Postman or Bruno?<span class="plus">+</span></summary>
-      <div class="faq-body"><p>No. You prepare specs and collections on your computer. Fathom Pulse runs them from your phone when you are away from your desk. It is not affiliated with or endorsed by Postman, Bruno, the OpenAPI Initiative or SmartBear.</p></div>
+      <div class="faq-body"><p>No. You prepare specs and collections on your computer. Fathom Pulse turns them into checks you can run in one tap. It is not affiliated with or endorsed by Postman, Bruno, the OpenAPI Initiative or SmartBear.</p></div>
     </details>
     <details class="faq-item">
       <summary>Is it a load testing tool?<span class="plus">+</span></summary>
