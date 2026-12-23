@@ -20,6 +20,7 @@
 ## Pages
 - Homepage (API spec runner and API client for Android): https://fathompulse.app/
 - How it works: https://fathompulse.app/how-to.html
+- Guide, run a Postman collection on Android and health-check an API: https://fathompulse.app/run-postman-collection-on-android.html
 - FAQ: https://fathompulse.app/faq.html
 - Support: https://fathompulse.app/support.html
 - Privacy Policy: https://fathompulse.app/privacy.html
