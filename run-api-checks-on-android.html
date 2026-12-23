@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>API Client for Android: Run OpenAPI, Swagger, Postman and Bruno Checks</title>
+<meta name="description" content="An API client and health check app for Android. Import an OpenAPI or Swagger spec, or a Postman or Bruno collection, tap Run and see pass or fail for every request. Free, no ads." />
+<link rel="canonical" href="https://fathompulse.app/run-api-checks-on-android.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Fathom Pulse" />
+<meta property="og:url" content="https://fathompulse.app/run-api-checks-on-android.html" />
+<meta property="og:title" content="API Client for Android: Run OpenAPI, Swagger, Postman and Bruno Checks" />
+<meta property="og:description" content="An API client and health check app for Android. Import an OpenAPI or Swagger spec, or a Postman or Bruno collection, tap Run and see pass or fail for every request. Free, no ads." />
+<meta property="og:image" content="https://fathompulse.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Fathom Pulse, an API client and health check app for Android" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="API Client for Android: Run OpenAPI, Swagger, Postman and Bruno Checks" />
+<meta name="twitter:description" content="An API client and health check app for Android. Import an OpenAPI or Swagger spec, or a Postman or Bruno collection, tap Run and see pass or fail for every request. Free, no ads." />
+<meta name="twitter:image" content="https://fathompulse.app/og.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#1B4965" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type":"Article","headline":"API Client for Android: Run OpenAPI, Swagger, Postman and Bruno Checks","description":"An API client and health check app for Android. Import an OpenAPI or Swagger spec, or a Postman or Bruno collection, tap Run and see pass or fail for every request. Free, no ads.","inLanguage":"en","datePublished":"2026-12-23","dateModified":"2026-12-23","mainEntityOfPage":"https://fathompulse.app/run-api-checks-on-android.html","image":"https://fathompulse.app/og.png","author":{"@type":"Organization","name":"Steadyline Labs","url":"https://steadylinelabs.com/"},"publisher":{"@type":"Organization","name":"Steadyline Labs","url":"https://steadylinelabs.com/"}},
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Fathom Pulse","item":"https://fathompulse.app/"},
+      {"@type":"ListItem","position":2,"name":"Run API checks on Android","item":"https://fathompulse.app/run-api-checks-on-android.html"}
+    ]},
+    {"@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Is there an OpenAPI / Swagger runner for Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. Fathom Pulse imports OpenAPI 3.0/3.1 and Swagger 2.0 specs (JSON or YAML) from a file, a link or pasted text. Every operation becomes a request, grouped by tag, and each request passes when the status is one of the documented 2xx codes. For JSON responses with a schema, the content type and required top-level fields are checked too."}},
+    {"@type":"Question","name":"Can I run a Postman collection on Android?","acceptedAnswer":{"@type":"Answer","text":"Yes. Share a Postman v2.1 collection JSON (and its environment) into the app and tap Run. Requests go straight from the phone to your API, and pm.test and pm.expect scripts and chained variables run in the app. Postman API sync is a Pro feature."}},
+    {"@type":"Question","name":"Can I use a Bruno collection on mobile?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import a zipped .bru folder, Bruno's exported JSON, OpenCollection YAML or a single .bru file. Scripts, tests and assert blocks run. Unsupported pieces such as digest auth, OAuth2 token fetch, bru.sendRequest, gRPC, WebSocket and file bodies are skipped with a clear note."}},
+    {"@type":"Question","name":"Is it an API client or a health check app?","acceptedAnswer":{"@type":"Answer","text":"Both. Use it as a REST client for quick HTTP requests, as a smoke test runner with a one-tap preset (collection, folder, environment), or, with Pro, as an API monitor with scheduled checks and alerts. Each request shows its status, time and failure reason."}},
+    {"@type":"Question","name":"Does it replace Postman or Bruno?","acceptedAnswer":{"@type":"Answer","text":"No. You prepare specs and collections on your computer. Fathom Pulse runs them from your phone when you are away from your desk. It is not affiliated with or endorsed by Postman, Bruno, the OpenAPI Initiative or SmartBear."}},
+    {"@type":"Question","name":"Is it a load testing tool?","acceptedAnswer":{"@type":"Answer","text":"No. It sends your requests one by one, or a few in parallel, to answer whether your API is up and returning what you expect. It makes no claims about capacity or stress."}},
+    {"@type":"Question","name":"Does it cost anything?","acceptedAnswer":{"@type":"Answer","text":"Free to use, with no ads and no account. Pro (monthly, yearly or lifetime) adds home screen widget and other one-tap triggers, Postman API sync, scheduled checks with alerts and custom certificates. See pricing on the home page."}}
+    ]}
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="mark"><img src="/favicon.svg" alt="Fathom Pulse logo" width="64" height="64" /></span>
+      Fathom Pulse
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a href="how-to.html">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <nav aria-label="Menu">
+        <a href="how-to.html">How it works</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="store-pair">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom: 24px;">
+  <div class="wrap">
+    <span class="eyebrow">Guide</span>
+    <h1>An API client for Android: run OpenAPI, Swagger, Postman and Bruno checks from your phone</h1>
+    <p class="lead"><strong>Short answer:</strong> import an OpenAPI or Swagger spec, or a Postman or Bruno collection, into Fathom Pulse and tap Run. You get pass or fail for every request, with status, response time and the failure reason. It works as a REST client, a smoke test runner and (Pro) an API monitor. Free, no ads, no account.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:760px">
+    <h2 class="section-title">Why run API checks from your phone?</h2>
+    <p>You prepare specs and collections on your computer. But the moment you need an answer is often away from it: you deployed, you left, and someone asks whether the API is still fine. A phone that runs the same prepared checks answers in seconds, without opening a laptop.</p>
+
+    <h2 class="section-title" style="margin-top:32px">What you can import</h2>
+    <ul>
+      <li><strong>OpenAPI 3.0/3.1 and Swagger 2.0</strong> (JSON or YAML), from a file, a link or pasted text. Every operation becomes a request, parameters and bodies are filled from the spec, status checks come from the documented 2xx codes and response schemas, and security schemes become auth settings.</li>
+      <li><strong>Postman v2.1</strong> collections and environments, by file, paste or the share sheet.</li>
+      <li><strong>Bruno</strong> collections: zipped .bru folders, JSON or YAML, with scripts, tests and asserts.</li>
+    </ul>
+
+    <h2 class="section-title" style="margin-top:32px">How to do it</h2>
+    <ol>
+      <li><strong>Import on the phone.</strong> Install <a href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Fathom Pulse</a>, open Collections &amp; Environments and pick the file, paste it, or share it into the app from Files, Mail or Slack.</li>
+      <li><strong>Save a Smoke preset.</strong> Choose the collection, folder and environment you care about, such as a handful of health and login requests.</li>
+      <li><strong>Tap Run.</strong> Requests go straight from your phone to your API. pm.test and pm.expect scripts, pre-request scripts and variables chained between requests (a login token, for example) run in the app.</li>
+      <li><strong>Read the result.</strong> Pass or fail for the run, and per request the status, time and failure reason. Re-run only the failed requests, copy a request as curl, or share the result as text.</li>
+    </ol>
+    <figure style="margin:24px 0;text-align:center"><img src="imgs/fp-4_collections.webp" alt="Fathom Pulse collections screen on Android with an imported collection" width="270" height="480" loading="lazy" style="max-width:270px;width:100%;height:auto;border-radius:16px" /></figure>
+    <figure style="margin:24px 0;text-align:center"><img src="imgs/fp-2_result.webp" alt="Fathom Pulse result screen: 2 of 3 requests passed, one failed with status 500 and the reason" width="270" height="480" loading="lazy" style="max-width:270px;width:100%;height:auto;border-radius:16px" /></figure>
+
+    <h2 class="section-title" style="margin-top:32px">What it checks, and what it does not</h2>
+    <p>It answers &ldquo;is it up, and is the result still what I expect?&rdquo; with the checks from your spec or the assertions you already wrote. It shows response time per request from your device. It is not a load testing tool and makes no claims about capacity. It does not replace your desktop tools: it runs what you prepared there. APIs behind a VPN work when you connect the VPN on the phone. Use it only on APIs you own or are authorized to test.</p>
+    <figure style="margin:24px 0;text-align:center"><img src="imgs/fp-1_smoke-presets.webp" alt="Fathom Pulse Smoke presets on the Android dashboard" width="270" height="480" loading="lazy" style="max-width:270px;width:100%;height:auto;border-radius:16px" /></figure>
+
+    <h2 class="section-title" style="margin-top:32px">Questions</h2>
+    <details class="faq-item" open>
+      <summary>Is there an OpenAPI / Swagger runner for Android?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes. Fathom Pulse imports OpenAPI 3.0/3.1 and Swagger 2.0 specs (JSON or YAML) from a file, a link or pasted text. Every operation becomes a request, grouped by tag, and each request passes when the status is one of the documented 2xx codes. For JSON responses with a schema, the content type and required top-level fields are checked too.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Can I run a Postman collection on Android?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes. Share a Postman v2.1 collection JSON (and its environment) into the app and tap Run. Requests go straight from the phone to your API, and pm.test and pm.expect scripts and chained variables run in the app. Postman API sync is a Pro feature.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Can I use a Bruno collection on mobile?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes. Import a zipped .bru folder, Bruno's exported JSON, OpenCollection YAML or a single .bru file. Scripts, tests and assert blocks run. Unsupported pieces such as digest auth, OAuth2 token fetch, bru.sendRequest, gRPC, WebSocket and file bodies are skipped with a clear note.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Is it an API client or a health check app?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Both. Use it as a REST client for quick HTTP requests, as a smoke test runner with a one-tap preset (collection, folder, environment), or, with Pro, as an API monitor with scheduled checks and alerts. Each request shows its status, time and failure reason.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Does it replace Postman or Bruno?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>No. You prepare specs and collections on your computer. Fathom Pulse runs them from your phone when you are away from your desk. It is not affiliated with or endorsed by Postman, Bruno, the OpenAPI Initiative or SmartBear.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Is it a load testing tool?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>No. It sends your requests one by one, or a few in parallel, to answer whether your API is up and returning what you expect. It makes no claims about capacity or stress.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Does it cost anything?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Free to use, with no ads and no account. Pro (monthly, yearly or lifetime) adds home screen widget and other one-tap triggers, Postman API sync, scheduled checks with alerts and custom certificates. See pricing on the home page.</p></div>
+    </details>
+
+    <p style="margin-top:32px"><a href="how-to.html">Full step-by-step guide</a> · <a href="faq.html">More FAQ</a> · <a href="/#pricing">Pricing</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
+    <div class="links">
+      <a href="how-to.html">How it works</a>
+      <a href="run-api-checks-on-android.html">Run API checks on Android</a>
+      <a href="faq.html">FAQ</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+<div class="dl-strip" id="dlStrip" aria-label="Download Fathom Pulse">
+  <span>Fathom Pulse is free to try</span>
+  <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+  <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store data-strip>Coming soon to the App Store</a>
+</div>
+
+</body>
+</html>

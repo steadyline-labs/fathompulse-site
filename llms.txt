@@ -1,6 +1,6 @@
 # Fathom Pulse
 
-> Fathom Pulse is an API spec runner and API testing app for Android (iOS coming soon). Run your OpenAPI, Swagger, Postman or Bruno API tests from your phone. You prepare the spec or collection on your computer; the app runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. No account, no ads.
+> Fathom Pulse is an API client and health check app (an API spec runner) for Android (iOS coming soon). Run your OpenAPI, Swagger, Postman or Bruno API tests from your phone. You prepare the spec or collection on your computer; the app runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. No account, no ads.
 
 ## What it does
 - Imports OpenAPI 3.0/3.1 and Swagger 2.0 specs (JSON or YAML), Postman v2.1 collections and environments, and Bruno collections (zipped .bru folders, Bruno JSON export, OpenCollection YAML, single .bru files; Bruno scripts, tests and assert blocks run; unsupported pieces such as digest/OAuth2 token fetch, bru.sendRequest, gRPC/WebSocket and file bodies are skipped with a note): file, paste or share sheet. Postman API sync is a Pro feature.
@@ -20,7 +20,7 @@
 ## Pages
 - Homepage (API spec runner and API client for Android): https://fathompulse.app/
 - How it works: https://fathompulse.app/how-to.html
-- Guide, run a Postman collection on Android and health-check an API: https://fathompulse.app/run-postman-collection-on-android.html
+- Guide, API client for Android: run OpenAPI, Swagger, Postman and Bruno checks: https://fathompulse.app/run-api-checks-on-android.html
 - FAQ: https://fathompulse.app/faq.html
 - Support: https://fathompulse.app/support.html
 - Privacy Policy: https://fathompulse.app/privacy.html
