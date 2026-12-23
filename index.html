@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Fathom Pulse: API Spec Runner for Android</title>
+<title>Fathom Pulse: API Client and Health Checks for OpenAPI, Swagger, Postman and Bruno</title>
 <meta name="description" content="API client and health check app for Android. Import OpenAPI, Swagger, Postman or Bruno and get working API checks without writing them by hand. Pass or fail in seconds. Free, no ads, no account." />
 <link rel="canonical" href="https://fathompulse.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fathom Pulse" />
 <meta property="og:url" content="https://fathompulse.app/" />
-<meta property="og:title" content="Fathom Pulse: API Spec Runner for Android" />
+<meta property="og:title" content="Fathom Pulse: API Client and Health Checks for OpenAPI, Swagger, Postman and Bruno" />
 <meta property="og:description" content="API client and health check app for Android. Import OpenAPI, Swagger, Postman or Bruno and get working API checks without writing them by hand. Pass or fail in seconds. Free, no ads, no account." />
 <meta property="og:image" content="https://fathompulse.app/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Fathom Pulse, an API spec runner for Android" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fathom Pulse: API Spec Runner for Android" />
+<meta name="twitter:title" content="Fathom Pulse: API Client and Health Checks for OpenAPI, Swagger, Postman and Bruno" />
 <meta name="twitter:description" content="API client and health check app for Android. Import OpenAPI, Swagger, Postman or Bruno and get working API checks without writing them by hand. Pass or fail in seconds. Free, no ads, no account." />
 <meta name="twitter:image" content="https://fathompulse.app/og.png" />
 <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -61,15 +61,17 @@
   "url": "https://fathompulse.app/",
   "description": "An API client and health check app for testers and developers. Import OpenAPI, Swagger, Postman or Bruno and get working API checks without writing them by hand; run them with one tap, or schedule checks with alerts. No ads, no account.",
   "featureList": [
-    "Import OpenAPI 3.0/3.1 and Swagger 2.0 specs, or Postman v2.1 and Bruno collections and environments, by file, link, paste or share sheet",
-    "Run a whole collection, a folder or a single request",
-    "Pre-request and test scripts with pm.test and pm.expect, variables chained between requests",
-    "Stop on first failure and re-run only the failed requests",
-    "Smoke presets (collection, folder, environment) you run with one tap; pass or fail with status, time and failure reason per request",
-    "Re-run only the failed requests; copy any request as curl; share results as text",
-    "Home screen widget, quick tile or Control Center control, notification action and run links (Pro)",
-    "Postman API sync, custom certificates and mTLS, scheduled checks, SSL certificate expiry alerts (Pro)",
-    "No ads and no account; data stays on the device"
+    "Import OpenAPI 3.0/3.1, Swagger 2.0, Postman v2.1 and Bruno collections and environments (JSON, YAML, zip) by file, link, paste or share sheet",
+    "Spec to checks: requests grouped by tag with a baseUrl variable, example bodies, automatic checks (documented 2xx, content type, required fields) and auth from security schemes (bearer, basic, API key, OAuth 2 token)",
+    "Run a whole collection, a folder or a single request; stop on first failure and re-run only the failed requests",
+    "Pre-request and test scripts with pm.test and pm.expect, variable chaining, Bruno scripts and asserts",
+    "Per-request status, time and failure reason, timing breakdown (DNS, connect, TLS, wait, download) and certificate info",
+    "Production environments flagged orange; copy as curl with secrets masked; share results as text; backup export and import across Android and iOS",
+    "URL monitors run by hand (Free); scheduled checks every 15, 30, 60 or 240 minutes with down and up alerts, failure threshold, incident history, uptime and response-time chart, quiet hours and mute (Pro)",
+    "Widget run button, Quick Settings tile (Android), Control Center and Shortcuts or Siri (iOS), re-run from notification, run link for Slack, CI or a runbook (Pro)",
+    "SSL expiry alerts, Slack alerts and Postman API sync (Pro)",
+    "Custom CA, self-signed hosts and mTLS client certificates (Pro)",
+    "No ads, no account, data stays on the device; English and Turkish"
   ],
   "offers": [
     {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "Free to use, 1 Smoke preset, 3 results per collection, 1 pinned flow"},
@@ -90,6 +92,7 @@
     </a>
     <nav class="primary" aria-label="Main">
       <a href="how-to.html">How it works</a>
+      <a href="/#features">Features</a>
       <a href="/#pricing">Pricing</a>
       <a href="faq.html">FAQ</a>
       <a href="support.html">Support</a>
@@ -108,6 +111,7 @@
     <div class="wrap">
       <nav aria-label="Menu">
         <a href="how-to.html">How it works</a>
+        <a href="/#features">Features</a>
         <a href="/#pricing">Pricing</a>
         <a href="faq.html">FAQ</a>
         <a href="support.html">Support</a>
@@ -122,26 +126,138 @@
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Android · iOS coming soon · No account · No ads</span>
-    <h1>API smoke checks<br />in one tap.</h1>
-    <p class="lead"><strong>Fathom Pulse is an API client and health check app for testers and developers: import an OpenAPI or Swagger spec, a Postman collection or a Bruno collection and get working API checks, with no hand-written tests.</strong></p>
-    <p class="lead">
-      One client for every format, so you stop switching between tools. Spec in, checks out. Run them with one tap, see pass or fail in seconds, and use Pro scheduled checks and alerts as a lightweight monitor during incidents, with no account and no paid monitoring service. Part of the office toolset: a tester's tool, a developer's helper, an incident helper.
-    </p>
-    <div class="actions">
-      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
-      <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
-      <a class="btn btn-ghost" href="how-to.html">See how it works</a>
-      <a class="btn btn-ghost" href="run-api-checks-on-android.html">Run API checks on Android</a>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Android · iOS coming soon · No account · No ads</span>
+      <h1>API smoke checks<br />in <em>one tap.</em></h1>
+      <p class="lead"><strong>Fathom Pulse is a multi-format API client and health-check app for testers and developers.</strong> Import an OpenAPI or Swagger spec, a Postman collection or a Bruno collection and get working API checks, with no hand-written tests.</p>
+      <p class="lead">One client for every format, so you stop switching between tools. Spec in, checks out. Run with one tap, see pass or fail in seconds, and use Pro scheduled checks and alerts as a lightweight monitor during incidents. A tester's key tool, a developer's helper, an incident helper, part of the office.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+        <a class="btn btn-ghost" href="#features">See all features</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="phone"><img src="imgs/fp-2_result.webp" width="540" height="960" alt="Fathom Pulse run result with pass or fail, status, time and reason per request" fetchpriority="high" /></div>
+      <div class="float-chip chip-a"><i></i>12 passed</div>
+      <div class="float-chip chip-b"><i></i>GET /orders 200 · 142 ms</div>
     </div>
   </div>
 </section>
-
-<section class="alt">
+<section class="formats" aria-labelledby="fmt-h">
   <div class="wrap">
-    <h2 class="section-title">See it in action</h2>
-    <p class="section-sub">Import, run, read the result.</p>
+    <span class="kicker">One client</span>
+    <h2 class="section-title" id="fmt-h">Works with every format</h2>
+    <p class="section-sub">OpenAPI, Swagger, Postman and Bruno are all first-class. Spec in, green checks out.</p>
+    <div class="fmt-panels">
+      <article class="fmt"><header>openapi.yaml<span>OpenAPI 3.1</span></header><pre aria-label="openapi.yaml example"><code><b>openapi</b>: 3.1.0
+<b>paths</b>:
+  <b>/orders</b>:
+    <b>get</b>:
+      <b>responses</b>:
+        <u>"200"</u>:
+          content: application/json</code></pre><ul aria-label="Resulting checks"><li>GET /orders 200</li><li>content type matches</li><li>required fields: id, total</li></ul></article>
+      <article class="fmt"><header>swagger.json<span>Swagger 2.0</span></header><pre aria-label="swagger.json example"><code>{ <b>"swagger"</b>: <u>"2.0"</u>,
+  <b>"basePath"</b>: <u>"/v1"</u>,
+  <b>"paths"</b>: {
+    <b>"/users/{id}"</b>: {
+      <b>"get"</b>: { ... }
+    }
+  } }</code></pre><ul aria-label="Resulting checks"><li>GET /users/1 200</li><li>documented 2xx</li><li>bearer auth applied</li></ul></article>
+      <article class="fmt"><header>collection.json<span>Postman v2.1</span></header><pre aria-label="collection.json example"><code>{ <b>"info"</b>: {
+    <b>"schema"</b>: <u>".../v2.1.0/..."</u> },
+  <b>"item"</b>: [{
+    <b>"name"</b>: <u>"Login"</u>,
+    <b>"event"</b>: [ pm.test ]
+  }] }</code></pre><ul aria-label="Resulting checks"><li>POST /login 200</li><li>pm.test passed</li><li>token chained</li></ul></article>
+      <article class="fmt"><header>health.bru<span>Bruno</span></header><pre aria-label="health.bru example"><code><b>meta</b> {
+  name: Health
+}
+<b>get</b> {
+  url: {{baseUrl}}/health
+}
+<b>assert</b> {
+  res.status: eq 200
+}</code></pre><ul aria-label="Resulting checks"><li>GET /health 200</li><li>assert res.status</li><li>190 ms</li></ul></article>
+    </div>
+    <p class="fmt-note">OpenAPI 3.0 and 3.1, Swagger 2.0, Postman v2.1, Bruno (.bru zip, JSON, YAML). From a file, a link, pasted text or the share sheet.</p>
+  </div>
+</section>
+<section class="alt" id="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <span class="kicker">Roles</span>
+    <h2 class="section-title" id="who-h">Who it is for</h2>
+    <p class="section-sub">A tester's key tool, a developer's helper, an incident helper and part of the office toolset.</p>
+    <div class="who-grid">
+      <div class="who"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/></svg></div><h3>Testers</h3><p>Import the spec, get checks, run them and share a clear pass or fail. No test code to write first.</p></div>
+      <div class="who"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Developers</h3><p>Hit a real endpoint, chain a login token, copy any request as curl and see the timing breakdown.</p></div>
+      <div class="who"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></svg></div><h3>On-call and incident</h3><p>Run the smoke set, re-run only what failed and watch down and up alerts while you fix it.</p></div>
+      <div class="who"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 1.5 6 5.5"/></svg></div><h3>Teams and DevOps</h3><p>Share a run link for Slack, CI or a runbook, and cover internal APIs with your own CA or mTLS.</p></div>
+      <div class="who"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9a3 3 0 006 0 3 3 0 006 0 3 3 0 004 0M10 20v-5h4v5"/></svg></div><h3>Small business sites</h3><p>Watch your site and API with SSL expiry alerts, no monitoring service and no account.</p></div>
+    </div>
+  </div>
+</section>
+<section id="features" aria-labelledby="feat-h">
+  <div class="wrap">
+    <span class="kicker">Features</span>
+    <h2 class="section-title" id="feat-h">Everything in the app</h2>
+    <p class="section-sub">Every feature, grouped. Items marked Pro need Pro; the rest are free.</p>
+    <div class="feat-grid">
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg></div><h3>Import</h3><ul><li>OpenAPI and Swagger specs, JSON or YAML</li><li>Postman collections and environments</li><li>Bruno: .bru zip, JSON or YAML</li><li>Zip bundles</li><li>From a file, a link, pasted text or the share sheet</li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 13l2 2 3-4"/></svg></div><h3>Spec to checks</h3><ul><li>Requests grouped by tag, with a baseUrl variable</li><li>Example bodies filled in for you</li><li>Automatic checks: documented 2xx, content type, required fields</li><li>Security schemes become auth: bearer, basic, API key, OAuth 2 token</li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></div><h3>Run and test</h3><ul><li>Run a whole collection, a folder or one request</li><li>Stop on first fail, re-run only the failed</li><li>Status, time and reason for every request</li><li>Timing breakdown: DNS, connect, TLS, wait, download</li><li>Certificate info per request</li><li>Production environments flagged orange</li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg></div><h3>Scripts</h3><ul><li>Pre-request and test scripts</li><li>pm.test and pm.expect</li><li>Variable chaining between requests</li><li>Bruno scripts and asserts</li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Results and sharing</h3><ul><li>Copy any request as curl, secrets masked</li><li>Share a result as text</li><li>Pin the flows you run most</li><li>Backup export and import across Android and iOS</li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Triggers</h3><ul><li>Widget run button <span class="pro-tag">Pro</span></li><li>Quick Settings tile on Android <span class="pro-tag">Pro</span></li><li>Control Center and Shortcuts or Siri on iOS <span class="pro-tag">Pro</span></li><li>Re-run from the notification <span class="pro-tag">Pro</span></li><li>Run link for Slack, CI or a runbook, always asks to confirm <span class="pro-tag">Pro</span></li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Monitoring and alerts</h3><ul><li>URL monitors you run by hand</li><li>Scheduled checks every 15, 30, 60 or 240 minutes <span class="pro-tag">Pro</span></li><li>Down and up alerts, reminders, failure threshold <span class="pro-tag">Pro</span></li><li>Incident history, uptime and response-time chart <span class="pro-tag">Pro</span></li><li>Quiet hours and mute <span class="pro-tag">Pro</span></li><li>SSL expiry alerts <span class="pro-tag">Pro</span></li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1.2-4.6A8 8 0 1121 12z"/></svg></div><h3>Slack and sync</h3><ul><li>Alerts to a Slack channel <span class="pro-tag">Pro</span></li><li>Run links to drop into a thread or a runbook <span class="pro-tag">Pro</span></li><li>Postman API sync <span class="pro-tag">Pro</span></li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div><h3>TLS and mTLS</h3><ul><li>Your own custom CA <span class="pro-tag">Pro</span></li><li>Self-signed hosts <span class="pro-tag">Pro</span></li><li>mTLS client certificates <span class="pro-tag">Pro</span></li><li>Internal APIs over your VPN, connected as usual</li></ul></article>
+      <article class="feat"><div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Privacy</h3><ul><li>No ads and no account</li><li>Data stays on your device</li><li>Requests go straight from the phone to your API</li><li>English and Turkish</li></ul></article>
+    </div>
+    <div class="shots" aria-label="App screenshots">
+      <div class="phone"><img src="imgs/fp-1_smoke-presets.webp" width="540" height="960" loading="lazy" alt="Fathom Pulse Smoke presets on the Dashboard" /></div>
+      <div class="phone"><img src="imgs/fp-2_result.webp" width="540" height="960" loading="lazy" alt="Fathom Pulse result with status, time and failure reason" /></div>
+      <div class="phone"><img src="imgs/fp-4_collections.webp" width="540" height="960" loading="lazy" alt="Fathom Pulse imported collections" /></div>
+    </div>
+  </div>
+</section>
+<section class="alt" id="compare" aria-labelledby="cmp-h">
+  <div class="wrap">
+    <span class="kicker">Free and Pro</span>
+    <h2 class="section-title" id="cmp-h">Free and Pro, side by side</h2>
+    <p class="section-sub">Free is a complete client. Pro adds triggers, scheduling, alerts and TLS tools. Monthly, yearly with a 7-day trial, or lifetime.</p>
+    <div class="cmp-wrap"><table class="cmp">
+      <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Import OpenAPI, Swagger, Postman, Bruno</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Spec to checks, auto checks, auth from security schemes</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Run collection, folder or request; scripts; re-run failed</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Timing breakdown, certificate info, copy as curl, share text</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">URL monitors, run by hand</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Backup export and import</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">No ads, no account, data on device</th><td><span class="yes" aria-label="Included">&#10003;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Smoke presets</th><td>1</td><td>Unlimited</td></tr>
+        <tr><th scope="row">Results kept per collection</th><td>3</td><td>30</td></tr>
+        <tr><th scope="row">Pinned flows</th><td>1</td><td>10</td></tr>
+        <tr><th scope="row">Widget, Quick Settings tile, Control Center, Shortcuts, notification re-run</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Run link for Slack, CI or a runbook</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Scheduled checks with down and up alerts</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Incident history, uptime and response-time chart</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Quiet hours and mute</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">SSL expiry alerts</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Slack alerts</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Postman API sync</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+        <tr><th scope="row">Custom CA, self-signed hosts, mTLS client certificates</th><td><span class="no" aria-label="Not included">&ndash;</span></td><td><span class="yes" aria-label="Included">&#10003;</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <span class="kicker">Watch a run</span>
+    <h2 class="section-title">Import, run, read the result</h2>
+    <p class="section-sub">Pass or fail in seconds, re-run only what failed, alert Slack.</p>
     <figure class="demo-video">
       <video autoplay muted loop playsinline preload="metadata" poster="assets/fathompulse-demo-poster.jpg" width="540" height="960" aria-label="Fathom Pulse running a Smoke check: pass or fail in seconds, re-run only what failed, Slack alerts">
         <source src="assets/fathompulse-demo.webm" type="video/webm" />
@@ -150,74 +266,21 @@
     </figure>
   </div>
 </section>
-
-<section>
+<section class="alt" id="use-cases" aria-labelledby="uc-h" hidden>
   <div class="wrap">
-    <h2 class="section-title">Spec in, checks out. Tap once.</h2>
-    <p class="section-sub">Save a preset (collection, folder, environment) and run it from wherever you are. See pass or fail in seconds, and exactly which request failed and why.</p>
-    <div class="grid">
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>One tap, several ways</h3>
-        <p>Run a preset from the Dashboard, and with Pro from a home screen widget, a quick tile (Android) or Control Center control (iOS 18 or later), a notification action or a run link you drop in Slack, a CI job or a runbook. Run links always ask for one confirmation first.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Import what you already have</h3>
-        <p>Bring in an OpenAPI or Swagger spec, a Postman or Bruno collection and environment, by file, link, paste or the share sheet. With Pro, sync from the Postman API.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Real scripts and chaining</h3>
-        <p>Pre-request and test scripts, pm.test and pm.expect checks, and variables chained from one request to the next, such as a login token.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-        <h3>Built for backend and QA</h3>
-        <p>Run a whole collection, a folder or a single request. Stop on first failure, re-run only the failed ones, see status, time and failure reason per request, copy any request as curl.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9"/></svg></div>
-        <h3>Scheduled checks and Slack alerts</h3>
-        <p>With Pro, run checks on a schedule and get an alert or a Slack message when something fails. Scheduling is best effort: your phone decides the exact timing.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3" stroke-linecap="round"/></svg></div>
-        <h3>Internal APIs and certificates</h3>
-        <p>With Pro, add your company CA, trust self-signed hosts or present a client certificate (mTLS). VPN is up to you: connect it on the phone as usual.</p>
-      </div>
+    <span class="kicker">Use cases</span>
+    <h2 class="section-title" id="uc-h">Use cases in motion</h2>
+    <p class="section-sub">Eight short clips, one per use case.</p>
+    <div class="uc-grid">
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Release smoke</strong><span>Run the smoke set before every release and see exactly what broke.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Spec to checks</strong><span>Drop in an OpenAPI file and get working checks without writing any.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>One client, every format</strong><span>OpenAPI, Swagger, Postman and Bruno in the same app.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Incident</strong><span>Re-run the failed requests while you fix, and share the result.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Scheduled monitoring and SSL</strong><span>Down and up alerts, uptime chart and certificate expiry warnings.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Team run link</strong><span>One link for Slack, CI or a runbook, with a confirmation first.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Internal mTLS</strong><span>Your own CA and client certificates for internal APIs.</span></figcaption></figure>
+      <figure class="uc"><div class="uc-media"></div><figcaption><strong>Small business site</strong><span>Keep an eye on your site and API with no monitoring service.</span></figcaption></figure>
     </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2 class="section-title">Run your API checks from your phone</h2>
-    <p class="section-sub">
-      Fathom Pulse is an API runner and API client for Android built around one job: running the API checks you
-      have already prepared. Import them, save a preset, and run the whole set, a folder or a single request from your
-      phone, with pre-request and test scripts and variables chained between requests.
-    </p>
-    <p class="section-sub">
-      Use it as a quick API tester and smoke test app: one tap gives you pass or fail for the run, plus status,
-      time and failure reason for each request. It runs OpenAPI, Swagger, Postman and Bruno imports, and it is not a load testing tool.
-    </p>
-    <p class="section-sub">
-      With Pro you can also run checks on a schedule and get an alert or a Slack message when something fails,
-      a lightweight way to monitor an API. Scheduling is best effort, so it is not an uptime monitoring service.
-    </p>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2 class="section-title">A runner, not a replacement</h2>
-    <p class="section-sub">
-      Write and edit your specs and collections on your computer, in the tools you already use. Fathom Pulse does one job:
-      run the checks you already prepared from your phone. It is not a load testing tool. Internal APIs behind a
-      VPN work the way you'd expect: connect your VPN on the phone first. Postman is a trademark of its owner;
-      Fathom Pulse reads Postman collection files and is not affiliated with or endorsed by Postman. Bruno is a trademark of its owner; Fathom Pulse reads Bruno collections and is not affiliated with or endorsed by Bruno. OpenAPI is a trademark of the Linux Foundation and Swagger is a trademark of SmartBear Software; Fathom Pulse is not affiliated with either.
-    </p>
   </div>
 </section>
 
@@ -304,6 +367,10 @@
     </div>
   </div>
 </section>
+
+<div class="wrap tm-note">
+  <p>Fathom Pulse is not a load testing tool. Postman is a trademark of its owner; Fathom Pulse reads Postman collection files and is not affiliated with or endorsed by Postman. Bruno is a trademark of its owner; Fathom Pulse reads Bruno collections and is not affiliated with or endorsed by Bruno. OpenAPI is a trademark of the Linux Foundation and Swagger is a trademark of SmartBear Software; Fathom Pulse is not affiliated with either.</p>
+</div>
 
 <div class="disclaimer-banner">
   Fathom Pulse only tests APIs you already own or are authorized to test. See the <a href="terms.html">Terms of Service</a>.

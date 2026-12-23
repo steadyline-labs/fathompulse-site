@@ -1,17 +1,35 @@
 # Fathom Pulse
 
-> Fathom Pulse is an API client and health check app (an API spec runner) for Android (iOS coming soon). Run your OpenAPI, Swagger, Postman or Bruno API tests from your phone. You prepare the spec or collection on your computer; the app runs its Smoke checks from your phone with one tap, so you do not need to be at your desk when it matters. No account, no ads.
+> Fathom Pulse is a multi-format API client and health-check app for Android (iOS coming soon). Import an OpenAPI, Swagger, Postman or Bruno spec or collection and run it as API checks with one tap. No account, no ads.
 
 ## What it does
-- Imports OpenAPI 3.0/3.1 and Swagger 2.0 specs (JSON or YAML), Postman v2.1 collections and environments, and Bruno collections (zipped .bru folders, Bruno JSON export, OpenCollection YAML, single .bru files; Bruno scripts, tests and assert blocks run; unsupported pieces such as digest/OAuth2 token fetch, bru.sendRequest, gRPC/WebSocket and file bodies are skipped with a note): file, paste or share sheet. Postman API sync is a Pro feature.
-- Smoke presets (collection, folder, environment): run with one tap from the Dashboard. 1 preset in Free, unlimited in Pro. Production environments are marked in orange.
-- Runs a whole collection, a folder or a single request, with pre-request and test scripts (pm.test, pm.expect) and variables chained between requests.
-- Result: pass or fail for the run, and per request status, time and failure reason. Stops on first failure, re-runs only the failed requests, copies requests as curl, shares results as text and can send a summary to Slack.
-- Pro triggers: home screen widget, quick settings tile (Android) or Control Center control (iOS 18 or later), notification Re-run, and run links for Slack, CI or runbooks (a run link always asks for confirmation first).
-- Pro also adds Postman API sync, custom certificates and mTLS (company CA, self-signed hosts, client certificate), scheduled checks with alerts (best effort, no exact-time guarantee), Slack webhook alerts, SSL certificate expiry alerts, 30 results per collection and 10 pinned flows. Free includes 3 results per collection and 1 pinned flow.
+Fathom Pulse is a multi-format API client and health-check app: a tester's key tool, a developer's helper, an incident helper and part of the office toolset. OpenAPI, Swagger, Postman and Bruno are supported equally. It is not a load testing tool.
+
+FREE
+- Import: OpenAPI 3.0/3.1 and Swagger 2.0 (JSON or YAML; file, link, paste or share), Postman v2.1 collections and environments, Bruno (.bru zip, JSON, YAML), zip bundles.
+- Spec to checks: requests grouped by tag with a baseUrl variable, example bodies, automatic checks (documented 2xx, content type, required fields), security schemes become auth (bearer, basic, API key, OAuth 2 token).
+- Run and test: whole collection, folder or single request; stop on first fail; re-run failed; per-request status, time and reason; timing breakdown (DNS, connect, TLS, wait, download); certificate info; production environments flagged orange.
+- Scripts: pre-request and test scripts (pm.test, pm.expect), variable chaining, Bruno scripts and asserts.
+- Results and sharing: copy as curl (secrets masked), share a result as text, 1 Smoke preset, 3 results per collection, 1 pin, backup export and import across Android and iOS.
+- URL monitors run by hand.
+- Privacy: no ads, no account, data stays on the device. English and Turkish.
+
+PRO (monthly, yearly with a 7-day trial, or lifetime)
+- Unlimited presets, 30 results per collection, 10 pins.
+- Triggers: widget run button, Quick Settings tile (Android), Control Center and Shortcuts or Siri (iOS), re-run from the notification, run link for Slack, CI or a runbook (always asks to confirm).
+- Monitoring: scheduled checks every 15, 30, 60 or 240 minutes with down and up alerts, reminders, failure threshold, incident history, uptime and response-time chart, quiet hours, mute; SSL expiry alerts; Slack alerts.
+- Postman API sync.
+- TLS: custom CA, self-signed hosts, mTLS client certificates.
+
+## Who it is for
+- Testers: import the spec, get checks, share a clear pass or fail.
+- Developers: hit real endpoints, chain tokens, copy as curl, see timing.
+- On-call and incident: run the smoke set, re-run failures, watch alerts.
+- Teams and DevOps: run links for Slack, CI and runbooks; internal APIs with your CA or mTLS.
+- Small business sites: watch a site and API with SSL expiry alerts, no account.
 
 ## Key facts
-- Not a replacement for Postman or Bruno and not a load testing tool. Not affiliated with or endorsed by Postman or Bruno.
+- Not a load testing tool. Not affiliated with or endorsed by Postman or Bruno.
 - Price: free to use. Pro is $4.99 monthly, $25.99 yearly (Save 56% vs monthly) or $49.99 lifetime (one-time); 7-day free trial on monthly and yearly; subscriptions auto-renew and are cancelled in App Store or Google Play settings (regional prices may differ). No ads. No account.
 - Privacy: no account. Collections, environments and results stay on the device. Firebase Analytics and Crashlytics collect anonymous usage and crash data; Google signals are off; no advertising ID.
 - Requests go straight from the phone to the user's API. APIs behind a VPN work when the user connects their VPN on the phone.
