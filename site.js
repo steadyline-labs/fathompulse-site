@@ -66,74 +66,118 @@ var APP_STORE_URL = "";
   else if (desktop.addListener) desktop.addListener(onChange);
 })();
 
-/* ---- Demo video: play only while visible; poster only for reduced motion ---- */
 (function () {
   "use strict";
-  var v = document.querySelector(".demo-video video");
-  if (!v) return;
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce) {
-    v.removeAttribute("autoplay");
-    v.pause();
-    return;
-  }
-  v.removeAttribute("autoplay");
-  if (!("IntersectionObserver" in window)) { v.play().catch(function () {}); return; }
-  new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { v.play().catch(function () {}); } else { v.pause(); }
-    });
-  }, { threshold: 0.25 }).observe(v);
-})();
+  var grid = document.querySelector("#use-cases .uc-grid");
+  if (!grid) return;
+  var section = document.getElementById("use-cases");
+  var cards = [].slice.call(grid.querySelectorAll(".uc"));
+  var dots = [].slice.call(section.querySelectorAll(".uc-dot"));
+  var conn = navigator.connection || {};
+  var noAuto = !!(conn.saveData) || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var mobile = window.matchMedia("(max-width: 899px)");
+  var active = -1, auto = !noAuto, visible = false, userPaused = false;
 
-/* ---- Download strip: after the first screen; hidden while an in-page store button or the footer is visible ---- */
-(function () {
-  "use strict";
-  var bar = document.getElementById("dlStrip");
-  if (!bar) return;
-  var targets = [];
-  var all = document.querySelectorAll("[data-app-store], a[href*='play.google.com']");
-  for (var i = 0; i < all.length; i++) {
-    if (!bar.contains(all[i]) && !all[i].closest("header, nav")) targets.push(all[i]);
+  function vid(i) { return cards[i] && cards[i].querySelector("video"); }
+  function load(i) {
+    var v = vid(i);
+    if (v && !v.getAttribute("src")) { v.preload = "metadata"; v.setAttribute("src", v.getAttribute("data-src")); }
+    return v;
   }
-  var footer = document.querySelector(".site-footer");
-  if (footer) targets.push(footer);
-  var seen = [];
-  var past = false;
-  function update() {
-    var hit = false;
-    for (var k = 0; k < seen.length; k++) if (seen[k]) hit = true;
-    bar.classList.toggle("is-visible", past && !hit);
-  }
-  window.addEventListener("scroll", function () {
-    past = window.scrollY > Math.min(400, window.innerHeight * 0.6);
-    update();
-  }, { passive: true });
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { seen[targets.indexOf(e.target)] = e.isIntersecting; });
-      update();
+  function mark(i, playing) {
+    cards.forEach(function (c, k) {
+      c.classList.toggle("is-active", k === i);
+      c.classList.toggle("is-playing", k === i && playing);
+      c.classList.toggle("is-manual", noAuto);
     });
-    targets.forEach(function (t) { io.observe(t); });
+    dots.forEach(function (d, k) { d.classList.toggle("is-on", k === i); });
+    var t = cards[i] && cards[i].querySelector(".uc-toggle");
+    if (t) t.setAttribute("aria-label", (playing ? "Pause " : "Play ") + vid(i).getAttribute("aria-label"));
   }
-})();
-
-(function () {
-  "use strict";
-  var vids = document.querySelectorAll("video[data-src]");
-  if (!vids.length) return;
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function play(v) {
-    if (reduce) return;
-    if (!v.getAttribute("src")) v.setAttribute("src", v.getAttribute("data-src"));
+  function stopOthers(i) {
+    cards.forEach(function (c, k) {
+      var v = vid(k);
+      if (k !== i && v && !v.paused) { v.pause(); }
+    });
+  }
+  function play(i) {
+    var v = load(i);
+    if (!v) return;
+    stopOthers(i);
+    v.loop = !auto;
+    userPaused = false;
     var p = v.play();
-    if (p && p.catch) p.catch(function () {});
+    if (p && p.catch) p.catch(function () { mark(i, false); });
+    mark(i, true);
+    if (i + 1 < cards.length && auto) load(i + 1);
   }
-  if (!("IntersectionObserver" in window)) return;
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) play(e.target); else e.target.pause();
+  function show(i, doPlay) {
+    active = i;
+    if (doPlay && visible && !noAuto || doPlay === "force") play(i);
+    else { stopOthers(i); mark(i, false); }
+  }
+  function stopAuto() {
+    if (!auto && noAuto) return;
+    auto = false;
+    var v = vid(active); if (v) v.loop = true;
+  }
+  function scrollTo(i) {
+    if (!mobile.matches) return;
+    var c = cards[i];
+    grid.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(grid).paddingLeft), behavior: "smooth" });
+  }
+  function advance() {
+    if (!auto) return;
+    var n = active + 1;
+    if (n >= cards.length) { if (mobile.matches) { auto = false; return; } n = 0; }
+    show(n, true);
+    scrollTo(n);
+  }
+  cards.forEach(function (c, i) {
+    var v = vid(i);
+    v.addEventListener("ended", function () { if (i === active) advance(); });
+    c.querySelector(".uc-toggle").addEventListener("click", function (e) {
+      e.stopPropagation(); stopAuto();
+      if (v.paused) { active = i; play(i); } else { v.pause(); userPaused = true; mark(i, false); }
     });
-  }, { threshold: 0.35, rootMargin: "100px 0px" });
-  vids.forEach(function (v) { io.observe(v); });
+    c.addEventListener("click", function () {
+      if (mobile.matches) return;
+      stopAuto(); active = i; play(i);
+    });
+    if (window.matchMedia("(hover: hover)").matches) {
+      c.addEventListener("mouseenter", function () {
+        if (mobile.matches || i === active && !vid(i).paused) return;
+        stopAuto(); active = i; play(i);
+      });
+    }
+    v.addEventListener("pause", function () { if (i === active) c.classList.remove("is-playing"); });
+    v.addEventListener("play", function () { if (i === active) c.classList.add("is-playing"); });
+  });
+  dots.forEach(function (d, i) {
+    d.addEventListener("click", function () { stopAuto(); show(i, "force"); scrollTo(i); });
+  });
+  ["touchstart", "pointerdown", "wheel", "keydown"].forEach(function (ev) {
+    grid.addEventListener(ev, stopAuto, { passive: true });
+  });
+
+  if (!("IntersectionObserver" in window)) { mark(0, false); return; }
+  /* section visibility: play only while on screen */
+  new IntersectionObserver(function (entries) {
+    visible = entries[0].isIntersecting;
+    if (!visible) { var v = vid(active); if (v) v.pause(); }
+    else if (active < 0) show(0, true);
+    else if (!noAuto && !userPaused) play(active);
+  }, { threshold: 0.25 }).observe(section);
+  /* mobile: the most centered card is the one that plays */
+  var io = new IntersectionObserver(function (entries) {
+    if (!mobile.matches) return;
+    entries.forEach(function (e) {
+      if (!e.isIntersecting || e.intersectionRatio < 0.55) return;
+      var i = cards.indexOf(e.target);
+      if (i !== active) show(i, true);
+    });
+  }, { root: grid, threshold: 0.6 });
+  cards.forEach(function (c) { io.observe(c); });
+  mark(0, false);
+  if (noAuto) { cards.forEach(function (c) { c.classList.add("is-manual"); }); }
 })();
