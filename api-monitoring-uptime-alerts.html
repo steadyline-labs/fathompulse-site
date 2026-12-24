@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>API Monitoring and Uptime Alerts on Your Phone | Fathom Pulse</title>
+<meta name="description" content="Monitor APIs from your phone: scheduled checks, down and up alerts, SSL expiry and Slack alerts, plus incident response checks. No account, no ads." />
+<link rel="canonical" href="https://fathompulse.app/api-monitoring-uptime-alerts.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Fathom Pulse" />
+<meta property="og:url" content="https://fathompulse.app/api-monitoring-uptime-alerts.html" />
+<meta property="og:title" content="API Monitoring and Uptime Alerts on Your Phone | Fathom Pulse" />
+<meta property="og:description" content="Monitor APIs from your phone: scheduled checks, down and up alerts, SSL expiry and Slack alerts, plus incident response checks. No account, no ads." />
+<meta property="og:image" content="https://fathompulse.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Fathom Pulse, API monitoring and uptime alerts on Android" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="API Monitoring and Uptime Alerts on Your Phone | Fathom Pulse" />
+<meta name="twitter:description" content="Monitor APIs from your phone: scheduled checks, down and up alerts, SSL expiry and Slack alerts, plus incident response checks. No account, no ads." />
+<meta name="twitter:image" content="https://fathompulse.app/og.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#1B4965" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script src="site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "API Monitoring and Uptime Alerts on Your Phone | Fathom Pulse",
+      "description": "Monitor APIs from your phone: scheduled checks, down and up alerts, SSL expiry and Slack alerts, plus incident response checks. No account, no ads.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "mainEntityOfPage": "https://fathompulse.app/api-monitoring-uptime-alerts.html",
+      "image": "https://fathompulse.app/og.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Steadyline Labs",
+        "url": "https://steadylinelabs.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Steadyline Labs",
+        "url": "https://steadylinelabs.com/"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Fathom Pulse",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Android (iOS coming soon)",
+        "url": "https://fathompulse.app/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Fathom Pulse",
+          "item": "https://fathompulse.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "API monitoring and uptime alerts",
+          "item": "https://fathompulse.app/api-monitoring-uptime-alerts.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I monitor an API from my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. With Pro, Fathom Pulse runs scheduled checks every 15, 30, 60 or 240 minutes and alerts you when an API goes down and when it comes back up. On the free version you can run URL monitors by hand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it an uptime monitor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a lightweight one that runs on your device: down and up alerts, a failure threshold, reminders while down, incident history and an uptime and response-time chart. Checks are best effort, because the phone's system decides the exact timing. It is not a cloud monitoring service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it alert on SSL certificate expiry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with Pro. Fathom Pulse warns you before a certificate expires, and shows certificate info for every request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it send alerts to Slack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with Pro. Failed checks can post to a Slack channel, and a run link can be dropped into a thread or a runbook. A run link always asks for one confirmation before it runs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does it help during an incident?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run your smoke preset, re-run only the failed requests, read the status, time and failure reason, and share the result as text or a request as curl. All of this works from the phone, wherever there is no computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with internal APIs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Requests go straight from the phone, so APIs behind a VPN work when you connect the VPN on the phone. Pro adds a custom CA, self-signed hosts and mTLS client certificates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it a load testing tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It answers whether your API is up and returning what you expect. It makes no claims about capacity or stress."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="mark"><img src="/favicon.svg" alt="Fathom Pulse logo" width="64" height="64" /></span>
+      Fathom Pulse
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a href="how-to.html">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="wrap">
+      <nav aria-label="Menu">
+        <a href="how-to.html">How it works</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="store-pair">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+        <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom: 24px;">
+  <div class="wrap">
+    <span class="eyebrow">Guide</span>
+    <h1>API monitoring and uptime alerts on your phone, for incident response</h1>
+    <p class="lead"><strong>Short answer:</strong> Fathom Pulse watches your APIs from your phone. Scheduled checks with down and up alerts, SSL expiry and Slack alerts come with Pro; when an incident starts, you run the smoke set and re-run the failures in one tap, wherever there is no computer. No account, no ads.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+      <a class="btn btn-ghost btn-ios is-soon" aria-disabled="true" data-app-store>Coming soon to the App Store</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:760px">
+    <h2 class="section-title">API monitoring that starts from your spec</h2>
+    <p>A plain uptime check only pings a URL. Fathom Pulse can also watch the requests and checks you already have: an OpenAPI or Swagger spec, a Bruno or Postman collection, or a plain URL.</p>
+    <ul>
+      <li>URL monitors you run by hand (free).</li>
+      <li>Scheduled checks every 15, 30, 60 or 240 minutes (Pro, best effort: the phone's system decides the exact timing).</li>
+      <li>Down and up alerts, reminders while down and a failure threshold (Pro).</li>
+      <li>Incident history, uptime and response-time chart (Pro).</li>
+      <li>Quiet hours and mute (Pro).</li>
+      <li>SSL certificate expiry alerts (Pro).</li>
+      <li>Alerts to a Slack channel (Pro).</li>
+    </ul>
+
+    <h2 class="section-title" style="margin-top:32px">Incident response API checks</h2>
+    <p>An alert comes in and there is no computer around. Open Fathom Pulse and:</p>
+    <ol>
+      <li><strong>Run the smoke preset</strong> for the service: collection, folder and environment, saved once.</li>
+      <li><strong>Read what failed</strong>: status, time and failure reason per request, with a timing breakdown (DNS, connect, TLS, wait, download) and certificate info.</li>
+      <li><strong>Re-run only the failed requests</strong> after a fix, or stop on the first failure.</li>
+      <li><strong>Share</strong> the result as text, or a request as curl with secrets masked, in the incident channel.</li>
+    </ol>
+    <p>With Pro, the home screen widget, the Quick Settings tile and the re-run action on the notification start a run in one tap, and a run link puts the same check in a runbook.</p>
+    <figure style="margin:24px 0;text-align:center"><img src="imgs/fp-1_smoke-presets.webp" alt="Smoke presets on the Fathom Pulse dashboard, ready for an incident check" width="270" height="480" loading="lazy" style="max-width:270px;width:100%;height:auto;border-radius:16px" /></figure>
+
+    <h2 class="section-title" style="margin-top:32px">For on-call people, testers and small teams</h2>
+    <ul>
+      <li><strong>On-call developers</strong>: check whether it is really down before opening a laptop.</li>
+      <li><strong>Testers</strong>: watch a staging API after a release.</li>
+      <li><strong>Teams and DevOps</strong>: Slack alerts and run links; internal APIs with your own CA or mTLS (Pro).</li>
+      <li><strong>Small business sites</strong>: watch a site and its API with SSL expiry alerts, no monitoring service and no account.</li>
+    </ul>
+    <p>Need the client side too? See <a href="mobile-api-client.html">the mobile API client</a>.</p>
+
+    <h2 class="section-title" style="margin-top:32px">Questions</h2>
+    <details class="faq-item" open>
+      <summary>Can I monitor an API from my phone?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes. With Pro, Fathom Pulse runs scheduled checks every 15, 30, 60 or 240 minutes and alerts you when an API goes down and when it comes back up. On the free version you can run URL monitors by hand.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Is it an uptime monitor?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>It is a lightweight one that runs on your device: down and up alerts, a failure threshold, reminders while down, incident history and an uptime and response-time chart. Checks are best effort, because the phone&#x27;s system decides the exact timing. It is not a cloud monitoring service.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Does it alert on SSL certificate expiry?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes, with Pro. Fathom Pulse warns you before a certificate expires, and shows certificate info for every request.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Can it send alerts to Slack?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes, with Pro. Failed checks can post to a Slack channel, and a run link can be dropped into a thread or a runbook. A run link always asks for one confirmation before it runs.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>How does it help during an incident?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Run your smoke preset, re-run only the failed requests, read the status, time and failure reason, and share the result as text or a request as curl. All of this works from the phone, wherever there is no computer.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Does it work with internal APIs?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>Yes. Requests go straight from the phone, so APIs behind a VPN work when you connect the VPN on the phone. Pro adds a custom CA, self-signed hosts and mTLS client certificates.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Is it a load testing tool?<span class="plus">+</span></summary>
+      <div class="faq-body"><p>No. It answers whether your API is up and returning what you expect. It makes no claims about capacity or stress.</p></div>
+    </details>
+
+    <p style="margin-top:32px"><a href="mobile-api-client.html">Mobile API client</a> · <a href="api-monitoring-uptime-alerts.html">API monitoring and uptime alerts</a> · <a href="run-api-checks-on-android.html">Run API checks on Android</a> · <a href="how-to.html">How it works</a> · <a href="faq.html">FAQ</a> · <a href="/#pricing">Pricing</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="copyright">© 2026 Fathom Pulse by <a href="https://steadylinelabs.com">Steadyline Labs</a>. All rights reserved.</div>
+    <div class="links">
+      <a href="how-to.html">How it works</a>
+      <a href="run-api-checks-on-android.html">Run API checks on Android</a>
+      <a href="mobile-api-client.html">Mobile API client</a>
+      <a href="api-monitoring-uptime-alerts.html">API monitoring</a>
+      <a href="faq.html">FAQ</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</footer>
+
+<div class="dl-strip" id="dlStrip" aria-label="Download Fathom Pulse">
+  <span>Fathom Pulse is free to try</span>
+  <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.fathom.pulse">Get it on Google Play</a>
+  <a class="btn btn-ghost btn-sm btn-ios is-soon" aria-disabled="true" data-app-store data-strip>Coming soon to the App Store</a>
+</div>
+
+</body>
+</html>

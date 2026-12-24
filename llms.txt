@@ -1,6 +1,6 @@
 # Fathom Pulse
 
-> Fathom Pulse is a multi-format API client and health-check app for Android (iOS coming soon). Import an OpenAPI, Swagger, Postman or Bruno spec or collection and run it as API checks with one tap. No account, no ads.
+> Fathom Pulse is a multi-format mobile API client, REST client and health-check app for Android (iOS coming soon). Import an OpenAPI, Swagger, Postman or Bruno spec or collection and run it as API checks with one tap. No account, no ads.
 
 ## What it does
 Fathom Pulse is a multi-format API client and health-check app: a tester's key tool, a developer's helper, an incident helper and part of the office toolset. OpenAPI, Swagger, Postman and Bruno are supported equally. It is not a load testing tool.
@@ -39,7 +39,9 @@ Seven short clips on the homepage (right under the hero) (https://fathompulse.ap
 - Intended only for APIs the user owns or is authorized to test; see the Terms of Service.
 
 ## Pages
-- Homepage (API spec runner and API client for Android): https://fathompulse.app/
+- Homepage (mobile API client and REST client for Android): https://fathompulse.app/
+- Guide, mobile API client: REST client and API testing on your phone (OpenAPI/Swagger runner, Bruno and Postman collection runner, copy as curl): https://fathompulse.app/mobile-api-client.html
+- Guide, API monitoring and uptime alerts on your phone, for incident response (scheduled checks, down/up, SSL expiry and Slack alerts): https://fathompulse.app/api-monitoring-uptime-alerts.html
 - How it works: https://fathompulse.app/how-to.html
 - Guide, API client for Android: run OpenAPI, Swagger, Postman and Bruno checks: https://fathompulse.app/run-api-checks-on-android.html
 - FAQ: https://fathompulse.app/faq.html
