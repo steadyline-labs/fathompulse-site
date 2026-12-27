@@ -1,6 +1,6 @@
 # Fathom Pulse
 
-> Fathom Pulse is a multi-format mobile API client, REST client and health-check app for Android (iOS coming soon). Import an OpenAPI, Swagger, Postman or Bruno spec or collection and run it as API checks with one tap. No account, no ads.
+> Fathom Pulse is a multi-format mobile API client, REST client and health-check app for Android (iOS coming soon). Import an OpenAPI, Swagger, Postman or Bruno spec or collection and run it as API checks with one tap. No account needed. Free shows ads; Pro removes them.
 
 ## What it does
 Fathom Pulse is a multi-format API client and health-check app: a tester's key tool, a developer's helper, an incident helper and part of the office toolset. OpenAPI, Swagger, Postman and Bruno are supported equally. It is not a load testing tool.
@@ -12,9 +12,11 @@ FREE
 - Scripts: pre-request and test scripts (pm.test, pm.expect), variable chaining, Bruno scripts and asserts.
 - Results and sharing: copy as curl (secrets masked), share a result as text, 1 Smoke preset, 3 results per collection, 1 pin, backup export and import across Android and iOS.
 - URL monitors run by hand.
-- Privacy: no ads, no account, data stays on the device. English and Turkish.
+- No account, data stays on the device. English and Turkish.
+- Ads: Free shows Google AdMob ads (banner, interstitial, app open).
 
 PRO (monthly, yearly with a 7-day trial, or lifetime)
+- No ads.
 - Unlimited presets, 30 results per collection, 10 pins.
 - Triggers: widget run button, Quick Settings tile (Android), Control Center and Shortcuts or Siri (iOS), re-run from the notification, run link for Slack, CI or a runbook (always asks to confirm).
 - Monitoring: scheduled checks every 15, 30, 60 or 240 minutes with down and up alerts, reminders, failure threshold, incident history, uptime and response-time chart, quiet hours, mute; SSL expiry alerts; Slack alerts.
@@ -33,8 +35,8 @@ Seven short clips on the homepage (right under the hero) (https://fathompulse.ap
 
 ## Key facts
 - Not a load testing tool. Not affiliated with or endorsed by Postman or Bruno.
-- Price: free to use. Pro is $4.99 monthly, $25.99 yearly (Save 56% vs monthly) or $49.99 lifetime (one-time); 7-day free trial on monthly and yearly; subscriptions auto-renew and are cancelled in App Store or Google Play settings (regional prices may differ). No ads. No account.
-- Privacy: no account. Collections, environments and results stay on the device. Firebase Analytics and Crashlytics collect anonymous usage and crash data; Google signals are off; no advertising ID.
+- Price: free to use. Pro is $4.99 monthly, $25.99 yearly (Save 56% vs monthly) or $49.99 lifetime (one-time); 7-day free trial on monthly and yearly; subscriptions auto-renew and are cancelled in App Store or Google Play settings (regional prices may differ). No account needed. Free shows ads; Pro removes them.
+- Privacy: no account. Collections, environments and results stay on the device. Firebase Analytics and Crashlytics collect anonymous usage and crash data; Google signals are off; Analytics collects no advertising ID. Free shows Google AdMob ads, with Google's consent form where the law requires it; on Android AdMob uses the advertising ID. Pro shows no ads and never starts the ad SDK.
 - Requests go straight from the phone to the user's API. APIs behind a VPN work when the user connects their VPN on the phone.
 - Intended only for APIs the user owns or is authorized to test; see the Terms of Service.
 

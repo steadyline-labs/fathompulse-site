@@ -4,20 +4,20 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy - Fathom Pulse</title>
-<meta name="description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, no ads, anonymous Firebase usage and crash data." />
+<meta name="description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, Free shows AdMob ads and Pro shows none, anonymous Firebase usage and crash data." />
 <link rel="canonical" href="https://fathompulse.app/privacy.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fathom Pulse" />
 <meta property="og:url" content="https://fathompulse.app/privacy.html" />
 <meta property="og:title" content="Privacy Policy - Fathom Pulse" />
-<meta property="og:description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, no ads, anonymous Firebase usage and crash data." />
+<meta property="og:description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, Free shows AdMob ads and Pro shows none, anonymous Firebase usage and crash data." />
 <meta property="og:image" content="https://fathompulse.app/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Fathom Pulse, an API runner and API testing app for Android" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Privacy Policy - Fathom Pulse" />
-<meta name="twitter:description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, no ads, anonymous Firebase usage and crash data." />
+<meta name="twitter:description" content="What data Fathom Pulse handles and what it does not: collections stay on your device, Free shows AdMob ads and Pro shows none, anonymous Firebase usage and crash data." />
 <meta name="twitter:image" content="https://fathompulse.app/og.png" />
 <link rel="icon" href="/favicon.ico" sizes="32x32" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -75,7 +75,7 @@
 <section>
   <div class="wrap legal" style="max-width: 780px;">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 7, 2026</p>
+    <p class="updated">Last updated: December 27, 2026</p>
 
     <p>
       Fathom Pulse ("Fathom", "the app", "we") is developed by Steadyline Labs. It is a companion app
@@ -85,8 +85,9 @@
 
     <div class="callout">
       The short version: Fathom has no account system and no server of its own. Your collections,
-      environments and run results stay on your device. There are no ads and no tracking. We receive
-      only anonymous usage and crash data through Firebase, and the store handles your purchase.
+      environments and run results stay on your device. The Free plan shows Google AdMob ads, with
+      Google's consent form where the law requires it. Pro shows no ads. We receive only anonymous usage
+      and crash data through Firebase, and the store handles your purchase.
     </div>
 
     <h2>1. Data stored on your device</h2>
@@ -112,12 +113,14 @@
     <ul>
       <li><strong>Internet and network state:</strong> to send the requests your collections define.</li>
       <li><strong>Notifications:</strong> only if you allow them, for the run notification and for alerts from scheduled checks (Pro).</li>
+      <li><strong>Advertising ID (Android):</strong> com.google.android.gms.permission.AD_ID and the ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION and ACCESS_ADSERVICES_TOPICS permissions, added by the Google Mobile Ads SDK. They are used by AdMob on the Free plan only, to serve and measure ads. Pro never starts the ad SDK.</li>
     </ul>
     <p>The app does not request location, contacts, camera, microphone or photo access.</p>
 
     <h2>4. Third-party services</h2>
     <ul>
-      <li><strong>Firebase Analytics:</strong> anonymous usage events (for example which screens and features are used) to improve the app. It is tied to a random installation identifier, not to your identity, and never includes the content of your collections, requests or results. Google signals are turned off, the advertising ID is not collected and no ad personalization is used.</li>
+      <li><strong>Firebase Analytics:</strong> anonymous usage events (for example which screens and features are used) to improve the app. It is tied to a random installation identifier, not to your identity, and never includes the content of your collections, requests or results. Google signals are turned off, and Analytics does not collect the advertising ID or send ad personalization signals.</li>
+      <li><strong>Google AdMob (Free plan only):</strong> the Free plan shows ads from Google AdMob: a banner at the bottom of list screens, and now and then a full-screen ad after a finished result or import, or on a return to the app after several hours. Ads never show while a run is going. On Android, AdMob uses your device's advertising ID, IP address and general device information to serve and measure ads; you can reset or delete the advertising ID in your device's Google settings. On iPhone, the app does not ask for tracking permission, so AdMob does not get your advertising identifier and uses your IP address and general device information. Where the law requires it, Google's consent form asks for your choice before ads load, and you can change it any time in the app under Settings, Ad privacy options. AdMob never receives your collections, environments, requests or results. Pro shows no ads, and the ad SDK does not start.</li>
       <li><strong>Firebase Crashlytics:</strong> crash reports with technical details such as device model, operating system version and the stack trace, so we can fix crashes.</li>
       <li><strong>Firebase Remote Config:</strong> lets us adjust some app settings without an update, using an anonymous installation identifier.</li>
       <li><strong>Purchases (Google Play, App Store):</strong> Pro purchases and subscriptions are processed and managed by Apple or Google. We never see your card or other payment details; we only learn whether Pro is active for your store account.</li>
@@ -131,8 +134,8 @@
 
     <h2>5. What we don't do</h2>
     <ul>
-      <li>We show no ads and use no advertising identifier.</li>
-      <li>We do not track you across other apps or websites.</li>
+      <li>We show no ads to Pro users.</li>
+      <li>We never send your collections, requests or results to any ad or analytics service.</li>
       <li>We don't require an account, login or any personal identifier.</li>
       <li>We don't sell or share your data.</li>
     </ul>
